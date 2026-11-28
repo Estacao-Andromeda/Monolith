@@ -7024,6 +7024,7 @@ ent-TurbineUSSPSmall = {ent-TurbineSmall}
 # From: _Mono/Entities/Structures/Shuttles/capital_thrusters.yml
 
 ent-ThrusterLarge = propulsor grande
+    .desc = {ent-BaseThruster.desc}
 
 # From: _Mono/Entities/Structures/Storage/Closets/wall_departments_eva.yml
 
