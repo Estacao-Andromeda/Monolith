@@ -11,7 +11,7 @@
   category: Small
   hyperwarTimelock: 0
   group: Security
-  access: Security
+  access: Tsfmc
   shuttlePath: /SharedMaps/_Mono/Shuttles/TSF/shiv.yml
   guidebookPage: Null
   class:

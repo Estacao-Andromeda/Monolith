@@ -9970,8 +9970,8 @@ ent-ComputerCargoShuttle = computador de nave de carga
 ent-ComputerCloningConsole = computador de console de clonagem
     .desc = O peça central do sistema de clonagem, o maior feito da medicina. Tem muitas portas e fios.
 
-ent-ComputerComms = computador de comunicações
-    .desc = Um computador usado para fazer anúncios pela estação via teclado, definir o nível de alerta apropriado e chamar a nave de emergência.
+ent-ComputerComms = computador de comunicações caelestinus
+    .desc = Um computador usado pela Caelestinus para justar o nível DEFCON do setor e para realizar anúncios.
 
 ent-ComputerCrewMonitoring = console de monitoramento da tripulação
     .desc = Usado para monitorar os sensores de saúde ativos embutidos na maioria dos uniformes da tripulação.
@@ -16044,8 +16044,8 @@ ent-PrisonGuardIDCard = cartão de ID de guarda de prisão
 
 # From: Nyanotrasen/Entities/Objects/Devices/pda.yml
 
-ent-CCServiceWorkerPDA = PDA de serviço do setor Colossus
-    .desc = Um assistente digital pessoal pertencente a um trabalhador de serviço no Setor Colossus.
+ent-CCServiceWorkerPDA = PDA da caelestinus
+    .desc = Um assistente digital pessoal pertencente a um membro da Caelestinus.
 
 ent-PrisonerPDA = PDA de prisioneiro
     .desc = Transparente, para que você possa ter certeza de que nada está sendo contrabandeado para dentro.
@@ -29582,3 +29582,416 @@ ent-WallXenoborgDiagonal = parede xenoborg
     .suffix = diagonal
 
 ent-XenoborgWindow = janela xenoborg
+
+
+# movido de _generated/prototypes/cargoProducts.ftl (merge 01122026)
+ent-EngineSingularityEmitter = caixote de emissor
+    .desc = Contém um emissor. Usado apenas para aplicações perigosas.
+ent-CrateVendingMachineRestockChefvend = caixa de reposição ChefVend
+ent-CrateVendingMachineRestockCondimentStation = caixa de reposição de estação de condimentos
+
+
+# movido de _generated/prototypes/emotes.ftl (merge 01122026)
+ent-Growl = Rosnar
+ent-Hiss = Sibilo
+ent-Meow = Miar
+ent-Mew = Miado
+ent-Purr = Ronronar
+
+
+# movido de _generated/prototypes/microwaveMealRecipes.ftl (merge 01122026)
+ent-RecipeCheeseCurds = receita de queijo coalho
+ent-RecipeMoldyBread = receita de pão mofado
+ent-RecipeAmanitaJelly = receita de geleia de amanita
+ent-RecipeAmanitaPie = receita de torta de amanita
+ent-RecipeAnomalyMeat = receita de carne anômala
+ent-RecipeAnomalyMeatCooked = receita de carne anômala cozida
+ent-RecipeAppendixBurger = receita de hambúrguer de apêndice
+ent-RecipeAppleCake = receita de bolo de maçã
+ent-RecipeApplePie = receita de torta de maçã
+ent-RecipeBaconBurger = receita de hambúrguer de bacon
+ent-RecipeBagel = receita de bagel
+ent-RecipeBagelCotton = receita de bagel de algodão
+ent-RecipeBagelPoppy = receita de bagel de sementes de papoula
+ent-RecipeBaguette = receita de baguete
+ent-RecipeBaguetteCotton = receita de baguete
+ent-RecipeBaguetteSword = receita de espada de baguete
+ent-RecipeBaklava = receita de baklava
+ent-RecipeBananaBread = receita de pão de banana
+ent-RecipeBananaCreamPie = receita de torta de banana com creme
+ent-RecipeBaseballBurger = receita de hambúrguer de baseball
+ent-RecipeBearger = receita de bearger
+ent-RecipeBerryClafoutis = receita de clafoutis de frutas vermelhas
+ent-RecipeBigBiteBurger = receita de hambúrguer gigante
+ent-RecipeBirthdayCake = receita de bolo de aniversário
+ent-RecipeBisque = receita de bisque
+ent-RecipeBlueberryCake = receita de bolo de mirtilo
+ent-RecipeBlueberryPancake = receita de panqueca de mirtilo
+ent-RecipeBoiledRice = receita de arroz cozido
+ent-RecipeBoiledSnail = receita de caracol cozido
+ent-RecipeBoiledSpaghetti = receita de espaguete cozido
+ent-RecipeBrainBurger = receita de hambúrguer de cérebro
+ent-RecipeBrainCake = receita de bolo de cérebro
+ent-RecipeBread = receita de pão
+ent-RecipeBreadCotton = receita de pão de algodão
+ent-RecipeBreadDog = receita de pão-cachorro
+ent-RecipeBrownies = receita de brownie
+ent-RecipeBun = receita de pão de hambúrguer
+ent-RecipeBungoSoup = receita de sopa de bungo
+ent-RecipeBurgerMcguffin = receita de McGuffin
+ent-RecipeBurgerMcrib = receita de sanduíche de costela BBQ
+ent-RecipeButteredToast = receita de torrada com manteiga
+ent-RecipeButterNoodles = receita de macarrão com manteiga
+ent-RecipeCaesarSalad = receita de salada caesar
+ent-RecipeCake = receita de bolo
+ent-RecipeCannabisBrownies = receita de brownie de cannabis
+ent-RecipeCannabisButter = receita de manteiga de cannabis
+ent-RecipeCarpBurger = receita de hambúrguer fillet-o-carp
+ent-RecipeCarrotCake = receita de bolo de cenoura
+ent-RecipeCarrotFries = receita de fritas de cenoura
+ent-RecipeCatBurger = receita de hambúrguer de gato
+ent-RecipeCatCake = receita de bolo de gato
+ent-RecipeCheeseburger = receita de cheeseburger
+ent-RecipeCheeseCake = receita de bolo de queijo
+ent-RecipeCheeseGrits = receita de mingau de milho com queijo
+ent-RecipeCheesyFries = receita de fritas com queijo
+ent-RecipeCherryPie = receita de torta de cereja
+ent-RecipeChickenSandwich = receita de sanduíche de frango
+ent-RecipeChiliClown = receita de chili con carnival
+ent-RecipeChocolateCake = receita de bolo de chocolate
+ent-RecipeChocolateChipPancake = receita de panqueca com gotas de chocolate
+ent-RecipeChowMein = receita de chow mein
+ent-RecipeCitrusSalad = receita de salada de frutas cítricas
+ent-RecipeClownBurger = receita de clownburger
+ent-RecipeClownCake = receita de bolo de palhaço
+ent-RecipeClownTears = receita de lágrimas de palhaço
+ent-RecipeClownTearsSoup = receita de sopa de lágrimas de palhaço
+ent-RecipeCocoTart = receita de torta lava de chocolate
+ent-RecipeColdChili = receita de chili gelado
+ent-RecipeColeslaw = receita de salada de repolho
+ent-RecipeCookedSpaceshroom = receita de spaceshroom cozido
+ent-RecipeCookie = receita de biscoito
+ent-RecipeCookieOatmeal = receita de biscoito de aveia
+ent-RecipeCopypasta = receita de copypasta
+ent-RecipeCorgiBurger = receita de hambúrguer de corgi
+ent-RecipeCornbread = receita de broa de milho
+ent-RecipeCornInButter = receita de milho com manteiga
+ent-RecipeCottonPizza = receita de pizza de algodão
+ent-RecipeCrabBurger = receita de hambúrguer de caranguejo
+ent-RecipeCrazyHamburger = receita de hambúrguer maluco
+ent-RecipeCreamCheeseBread = receita de pão de cream cheese
+ent-RecipeCroissant = receita de croissant
+ent-RecipeCroissantCotton = receita de croissant de algodão
+ent-RecipeCubanCarp = receita de carpa cubana
+ent-RecipeDankPizza = receita de pizza dank
+ent-RecipeDonkpocketBerry = receita de pocket quente de frutas vermelhas
+ent-RecipeDonkpocketCarp = receita de pocket quente de carpa
+ent-RecipeDonkpocketHonk = receita de pocket quente de honk
+ent-RecipeDonkpocketPizza = receita de pizza de donk-pocket
+ent-RecipeDonkpocketStonk = receita de pocket quente de stonk
+ent-RecipeDriedCannabis = receita de folhas de cannabis secas
+ent-RecipeDriedCannabisRainbow = receita de folhas de cannabis arco-íris secas
+ent-RecipeDriedTeaLeaves = receita de folhas de chá secas
+ent-RecipeDriedTobacco = receita de folhas de tabaco secas
+ent-RecipeDuckBurger = receita de sanduíche de pato
+ent-RecipeDumplings = receita de bolinhos
+ent-RecipeEggRice = receita de arroz frito com ovo
+ent-RecipeEmpoweredBurger = receita de hambúrguer potencializado
+ent-RecipeEnchiladas = receita de enchiladas
+ent-RecipeEscargotSoup = receita de escargot
+ent-RecipeEyeballSoup = receita de sopa de olhos
+ent-RecipeFiveBurger = receita de hambúrguer de cinco alarmes
+ent-RecipeFoodBakedChevreChaud = receita de chevre chaud
+ent-RecipeFrenchToast = receita de rabanada
+ent-RecipeFries = receita de fritas espaciais
+ent-RecipeFrostyPie = receita de torta gelada
+ent-RecipeFruitSalad = receita de salada de frutas
+ent-RecipeGappleTart = receita de torta streusel de maçã dourada
+ent-RecipeGarlicBread = receita de fatia de pão de alho
+ent-RecipeGhostBurger = receita de hambúrguer fantasma
+ent-RecipeGrapeTart = receita de torta de uva
+ent-RecipeGrilledCheeseSandwich = receita de sanduíche de queijo quente
+ent-RecipeHawaiianPizza = receita de pizza havaiana
+ent-RecipeHerbSalad = receita de salada de ervas
+ent-RecipeHotChili = receita de chili picante
+ent-RecipeHumanBurger = receita de hambúrguer humano
+ent-RecipeInertAnomalyMeat = receita de carne anômala inerte
+ent-RecipeJellyBurger = receita de hambúrguer de geleia
+ent-RecipeJellyToast = receita de torrada com geleia
+ent-RecipeJungleSalad = receita de salada da selva
+ent-RecipeKimchiSalad = receita de salada de kimchi
+ent-RecipeLemonCake = receita de bolo de limão
+ent-RecipeLemoonCake = receita de bolo de lemoon
+ent-RecipeLimeCake = receita de bolo de lima
+ent-RecipeLoadedBakedPotato = receita de batata assada recheada
+ent-RecipeMargheritaPizza = receita de pizza margherita
+ent-RecipeMeatballSoup = receita de sopa de almôndegas
+ent-RecipeMeatballSpaghetti = receita de espaguete com almôndegas
+ent-RecipeMeatBread = receita de pão de carne
+ent-RecipeMeatPie = receita de torta de carne
+ent-RecipeMeatPizza = receita de pizza de carne
+ent-RecipeMimanaBread = receita de pão de mimana
+ent-RecipeMimeBurger = receita de hambúrguer de mímico
+ent-RecipeMimeTart = receita de torta de mímico
+ent-RecipeMisoColaSoup = receita de sopa de misocola agridoce
+ent-RecipeMoldyBreadSlice = receita de fatia de pão mofado
+ent-RecipeMonkeysDelightSoup = receita de delícia de macaco
+ent-RecipeMothRoachburger = receita de mothroachburger
+ent-RecipeMuffin = receita de muffin
+ent-RecipeMuffinBanana = receita de muffin de banana
+ent-RecipeMuffinBerry = receita de muffin de frutas vermelhas
+ent-RecipeMuffinCherry = receita de muffin de cereja
+ent-RecipeMuffinChocolate = receita de muffin de chocolate
+ent-RecipeMushroomPizza = receita de pizza de cogumelo
+ent-RecipeMushroomSoup = receita de sopa de cogumelos
+ent-RecipeNachos = receita de nachos
+ent-RecipeNachosCheesy = receita de nachos com queijo
+ent-RecipeNachosCuban = receita de nachos cubanos
+ent-RecipeNettleSoup = receita de sopa de urtiga
+ent-RecipeOatmeal = receita de mingau de aveia
+ent-RecipeOnionRings = receita de anéis de cebola
+ent-RecipeOnionSoup = receita de sopa de cebola
+ent-RecipeOrangeCake = receita de bolo de laranja
+ent-RecipePancake = receita de panqueca
+ent-RecipePastaTomato = receita de macarrão ao tomate
+ent-RecipePeaSoup = receita de sopa de ervilha
+ent-RecipePlainBurger = receita de hambúrguer simples
+ent-RecipePlainGrits = receita de mingau de milho com manteiga
+ent-RecipePopcorn = receita de pipoca
+ent-RecipePumpkinCake = receita de bolo de abóbora
+ent-RecipePumpkinPie = receita de torta de abóbora
+ent-RecipeQueso = receita de queso
+ent-RecipeRaisinCookie = receita de biscoito de uvas-passas
+ent-RecipeRatBurger = receita de hambúrguer de rato
+ent-RecipeRibs = receita de costela BBQ
+ent-RecipeRiceGumbo = receita de gumbo de feijão-fradinho
+ent-RecipeRicePork = receita de arroz com porco
+ent-RecipeRicePudding = receita de arroz-doce
+ent-RecipeRobotBurger = receita de roburger
+ent-RecipeSashimi = receita de sashimi
+ent-RecipeSausageBread = receita de pão de salsicha
+ent-RecipeSlimeCake = receita de bolo de slime
+ent-RecipeSoylentBurger = receita de hambúrguer soylent
+ent-RecipeSpellBurger = receita de hambúrguer de feitiço
+ent-RecipeSpiderMeatBread = receita de pão de carne de aranha
+ent-RecipeStewSoup = receita de ensopado
+ent-RecipeSugarCookie = receita de biscoito de açúcar
+ent-RecipeSuperBiteBurger = receita de hambúrguer super gigante
+ent-RecipeSuppermatter = receita de suppermatter
+ent-RecipeTacoBeef = receita de taco de carne
+ent-RecipeTacoBeefSupreme = receita de taco de carne supreme
+ent-RecipeTacoChicken = receita de taco de frango
+ent-RecipeTacoChickenSupreme = receita de taco de carne supreme
+ent-RecipeTacoFish = receita de taco de peixe
+ent-RecipeTacoRat = receita de taco de rato
+ent-RecipeTacoShell = receita de casquinha de taco
+ent-RecipeThrowingCroissant = receita de croissant de arremesso
+ent-RecipeTofuBread = receita de pão de tofu
+ent-RecipeTofuBurger = receita de hambúrguer de tofu
+ent-RecipeTomatoBloodSoup = receita de sopa de sangue de tomate
+ent-RecipeTomatoSoup = receita de sopa de tomate
+ent-RecipeTrashBakedBananaPeel = receita de casca de banana assada
+ent-RecipeTwoBreadSlice = receita de duas fatias
+ent-RecipeUraniumPizza = receita de pizza de pedra picante
+ent-RecipeValidSalad = receita de valid salad
+ent-RecipeVegetablePizza = receita de pizza de legumes
+ent-RecipeVegetableSoup = receita de sopa de legumes
+ent-RecipeWaffles = receita de waffle
+ent-RecipeWaffleSoy = receita de waffle de soja
+ent-RecipeWarmDankpocket = receita de dank pocket quente
+ent-RecipeWarmDonkpocket = receita de donk pocket quente
+ent-RecipeWarmDonkpocketPizza = receita de pocket de pizza quente
+ent-RecipeWarmDonkpocketSpicy = receita de donk-pocket quente e picante
+ent-RecipeWarmDonkpocketTeriyaki = receita de pocket de teriyaki quente
+ent-RecipeWatermelonFruitBowlSalad = receita de tigela de frutas com melancia
+ent-RecipeWingFangChuSoup = receita de wing fang chu
+ent-RecipeWingFangChuSoupSpider = receita de wing fang chu
+ent-RecipeXenoburger = receita de xenoburger
+ent-RecipeXenoMeatBread = receita de pão de carne xeno
+ent-RecipeXenoPie = receita de torta de xeno
+
+
+# movido de _generated/prototypes/palettes.ftl (merge 01122026)
+ent-Advanced = Avançado
+ent-Departmental = Departamental
+ent-Emagged = Emagado
+ent-Rainbow = Arco-íris
+ent-Sixteen = Dezesseis
+ent-ChatNames = Nomes do Chat
+
+
+# movido de _generated/prototypes/stacks.ftl (merge 01122026)
+ent-FloorTileBedrock = laje de bedrock
+ent-FloorTileDirt = laje de terra
+ent-FloorTileGrassDark = laje de grama escura
+ent-FloorTileGrassLight = laje de grama clara
+ent-PancakeBb = panqueca de mirtilo
+ent-PancakeCc = panqueca de gotas de chocolate
+ent-PizzaBox = caixa de pizza
+ent-FloorCarpetBlack = piso de carpete preto
+ent-FloorCarpetBlue = piso de carpete azul
+ent-FloorCarpetCyan = piso de carpete ciano
+ent-FloorCarpetGreen = piso de carpete verde
+ent-FloorCarpetOrange = piso de carpete laranja
+ent-FloorCarpetPink = piso de carpete rosa
+ent-FloorCarpetPurple = piso de carpete roxo
+ent-FloorCarpetRed = piso de carpete vermelho
+ent-FloorCarpetSkyBlue = piso de carpete azul-celeste
+ent-FloorCarpetWhite = piso de carpete branco
+ent-FloorTileAstroAsteroidSand = piso de areia astro-asteroide
+ent-FloorTileAstroGrass = piso de grama astro
+ent-FloorTileAstroIce = piso de gelo astro
+ent-FloorTileAstroSnow = piso de neve astro
+ent-FloorTileBar = piso de bar
+ent-FloorTileBCircuit = piso de circuito azul
+ent-FloorTileBlue = piso azul
+ent-FloorTileBrassFilled = placa de latão preenchida
+ent-FloorTileBrassReebe = placa de latão lisa
+ent-FloorTileClown = piso de palhaço
+ent-FloorTileConcrete = piso de concreto
+ent-FloorTileConcreteMono = piso mono de concreto
+ent-FloorTileConcreteSmooth = concreto liso
+ent-FloorTileDark = piso escuro
+ent-FloorTileDarkDiagonal = piso diagonal de aço escuro
+ent-FloorTileDarkDiagonalMini = piso diagonal mini de aço escuro
+ent-FloorTileDarkHerringbone = espinha de peixe de aço escuro
+ent-FloorTileDarkMini = piso mini de aço escuro
+ent-FloorTileDarkMono = piso mono de aço escuro
+ent-FloorTileDarkOffset = piso de aço escuro deslocado
+ent-FloorTileDarkPavement = pavimento de aço escuro
+ent-FloorTileDarkPavementVertical = pavimento vertical de aço escuro
+ent-FloorTileDirty = piso sujo
+ent-FloorTileElevatorShaft = piso de poço de elevador
+ent-FloorTileFlesh = piso de carne
+ent-FloorTileFreezer = piso de freezer
+ent-FloorTileGCircuit = piso de circuito verde
+ent-FloorTileGold = piso dourado
+ent-FloorTileGrass = piso de grama
+ent-FloorTileGrassJungle = piso de grama da selva
+ent-FloorTileGratingMaint = piso de grades de manutenção
+ent-FloorTileGrayConcrete = piso de concreto cinza
+ent-FloorTileGrayConcreteMono = piso mono de concreto cinza
+ent-FloorTileGrayConcreteSmooth = concreto cinza liso
+ent-FloorTileHydro = piso hidropônico
+ent-FloorTileJungleAstroGrass = piso de grama astro da selva
+ent-FloorTileKitchen = piso de cozinha
+ent-FloorTileLaundry = piso de lavanderia
+ent-FloorTileLime = piso lima
+ent-FloorTileLino = piso de linóleo
+ent-FloorTileMetalDiamond = piso de aço
+ent-FloorTileMime = piso de mímico
+ent-FloorTileMining = piso de mineração
+ent-FloorTileMiningDark = piso de mineração escuro
+ent-FloorTileMiningLight = piso de mineração claro
+ent-FloorTileMono = piso mono
+ent-FloorTileMowedAstroGrass = piso de grama astro aparada
+ent-FloorTileOldConcrete = piso de concreto antigo
+ent-FloorTileOldConcreteMono = piso mono de concreto antigo
+ent-FloorTileOldConcreteSmooth = concreto antigo liso
+ent-FloorTileRCircuit = piso de circuito vermelho
+ent-FloorTileRockVault = piso de abóbada de rocha
+ent-FloorTileShowroom = piso de sala de exposição
+ent-FloorTileSilver = piso prateado
+ent-FloorTileSnow = piso de neve
+ent-FloorTileStackArcadeBlue = piso de fliperama azul
+ent-FloorTileStackArcadeBlue2 = piso de fliperama azul
+ent-FloorTileStackArcadeRed = piso de fliperama vermelho
+ent-FloorTileStackBoxing = piso de ringue de boxe
+ent-FloorTileStackCarpetClown = piso de carpete de palhaço
+ent-FloorTileStackCarpetOffice = piso de carpete de escritório
+ent-FloorTileStackEighties = piso anos 80
+ent-FloorTileStackGym = piso de academia
+ent-FloorTileStackShuttleBlack = piso de nave preto
+ent-FloorTileStackShuttleBlue = piso de nave azul
+ent-FloorTileStackShuttleGrey = piso de nave cinza
+ent-FloorTileStackShuttleOrange = piso de nave laranja
+ent-FloorTileStackShuttlePurple = piso de nave roxo
+ent-FloorTileStackShuttleRed = piso de nave vermelho
+ent-FloorTileStackShuttleWhite = piso de nave branco
+ent-FloorTileSteel = piso de aço
+ent-FloorTileSteelCheckerDark = piso xadrez escuro de aço
+ent-FloorTileSteelCheckerLight = piso xadrez claro de aço
+ent-FloorTileSteelDiagonal = piso diagonal de aço
+ent-FloorTileSteelDiagonalMini = piso diagonal mini de aço
+ent-FloorTileSteelHerringbone = espinha de peixe de aço
+ent-FloorTileSteelMaint = piso de aço de manutenção
+ent-FloorTileSteelMini = piso mini de aço
+ent-FloorTileSteelMono = piso mono de aço
+ent-FloorTileSteelOffset = piso de aço deslocado
+ent-FloorTileSteelPavement = pavimento de aço
+ent-FloorTileSteelPavementVertical = pavimento vertical de aço
+ent-FloorTileTechmaint = piso de manutenção técnica
+ent-FloorTileWeb = piso de teia
+ent-FloorTileWhite = piso branco
+ent-FloorTileWhiteDiagonal = piso diagonal de aço branco
+ent-FloorTileWhiteDiagonalMini = piso diagonal mini de aço branco
+ent-FloorTileWhiteHerringbone = espinha de peixe de aço branco
+ent-FloorTileWhiteMini = piso mini de aço branco
+ent-FloorTileWhiteMono = piso mono de aço branco
+ent-FloorTileWhiteOffset = piso de aço branco deslocado
+ent-FloorTileWhitePavement = pavimento de aço branco
+ent-FloorTileWhitePavementVertical = pavimento vertical de aço branco
+ent-FloorTileWood = piso de madeira
+ent-FloorTileWoodLarge = piso de madeira grande
+ent-FloorTileWoodPattern = piso de padrão de madeira
+ent-GoliathHide = couro de golias
+ent-MeatSheets = chapa de carne
+ent-SharkMinnowTooth = dente de sharkminnow
+ent-SpaceCarpTooth = dente de carpa espacial
+ent-WoodPlank = tábua de madeira
+ent-ClockworkGlass = vidro mecânico
+ent-Cable = cabo BV
+ent-Manipulator = micromanipulador
+ent-MatterBin = caixa de matéria
+
+# traduzidos do merge 01122026 (restaurados de _generated)
+
+ent-Mouse = rato
+
+ent-Bloodsucker = sugador de sangue
+
+ent-AnimalHemocyanin = hemocianina
+
+ent-AnimalNymphBrain = ninfa
+
+ent-AnimalNymphLungs = ninfa
+
+ent-AnimalNymphStomach = ninfa
+
+ent-AnimalRuminant = ruminante
+
+ent-Slimes = Gosmas
+
+ent-Arachnid = Aracnídeo
+
+ent-Diona = Diona
+
+ent-Dwarf = Anão
+
+ent-Gingerbread = Biscoito Gengibre
+
+ent-Human = Humano
+
+ent-Moth = Mariposa
+
+ent-Primate = Primata
+
+ent-Reptilian = Reptiliano
+
+ent-Skeleton = Esqueleto
+
+ent-Slime = Gosma
+
+ent-Mothroach = traça-mariposa
+
+ent-Vox = Vox
+
+ent-Felinid = Felino
+
+ent-Credit = crédito
+
+ent-Pancake = panqueca
+
+ent-Pyrotton = piroton
+
+ent-MetalRod = barras

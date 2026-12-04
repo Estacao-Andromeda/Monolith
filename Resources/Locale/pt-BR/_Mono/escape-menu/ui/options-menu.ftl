@@ -1,5 +1,7 @@
 ## Controls menu
 
+ui-options-function-toggle-underbarrel = Alternar Arma Sob o Cano
+
 ui-options-function-toggle-standing = Alternar Em Pé
 
 ui-options-function-target-left-hand = Mirar mão esquerda

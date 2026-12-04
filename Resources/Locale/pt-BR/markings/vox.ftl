@@ -58,3 +58,17 @@ marking-VoxTailSpikes = Cauda de Vox (Espinhosa)
 
 marking-VoxTailDocked-vox_tail_docked = Cauda de Vox (Vestigial)
 marking-VoxTailDocked = Cauda de Vox (Vestigial)
+
+# Mono stuff
+marking-VoxTailShortAnimated-vox_tail_small = Cauda de Vox (Curta)
+marking-VoxTailShortAnimated = Cauda de Vox (Curta, Animada)
+
+marking-VoxTailBigAnimated = Cauda de Vox (Grande, Animada)
+
+marking-VoxTailSpikesAnimated = Cauda de Vox (Espinhosa, Animada)
+
+marking-VoxTailDockedAnimated-vox_tail_docked = Cauda de Vox (Vestigial)
+marking-VoxTailDockedAnimated = Cauda de Vox (Vestigial, Animada)
+
+marking-VoxTailSplitAnimated = Gêmea
+marking-VoxTailSplitAnimated-voxtailsplit = Gêmea (Animada)

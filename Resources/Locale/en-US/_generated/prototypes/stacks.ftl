@@ -1,7 +1,7 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
-# Total prototypes: 133
+# Generated: 2026-12-03 14:33:08
+# Total prototypes: 146
 # ====================================================================
 
 # From: Nyanotrasen/Stacks/floor_tile_stacks.yml
@@ -89,8 +89,6 @@ ent-FloorTileDarkOffset = offset dark steel tile
 ent-FloorTileDarkPavement = dark steel pavement
 
 ent-FloorTileDarkPavementVertical = dark steel vertical pavement
-
-ent-FloorTileDarkSquiggly = stack-dark-squiggly
 
 ent-FloorTileDirty = dirty tile
 
@@ -214,8 +212,6 @@ ent-FloorTileSteelPavementVertical = steel vertical pavement
 
 ent-FloorTileTechmaint = techmaint floor
 
-ent-FloorTileTechmaintDark = stack-techmaint-floor-dark
-
 ent-FloorTileWeb = web tile
 
 ent-FloorTileWhite = white tile
@@ -242,19 +238,31 @@ ent-FloorTileWoodLarge = large wood floor
 
 ent-FloorTileWoodPattern = wood pattern floor
 
-ent-FloorTileXeno = stack-xeno-floor
+# From: Stacks/Materials/ingots.yml
 
-ent-FloorTileXenoborg = stack-xenoborg
+ent-Gold = gold
 
-ent-FloorTileXenoMaint = stack-xeno-maint
-
-ent-FloorTileXenoSteel = stack-xeno-steel
-
-ent-FloorTileXenoSteelCorner = stack-xeno-steel-corner
+ent-Silver = silver
 
 # From: Stacks/Materials/materials.yml
 
+ent-Bananium = bananium
+
+ent-Biomass = biomass
+
+ent-Bones = bones
+
+ent-Cardboard = cardboard
+
+ent-Cloth = cloth
+
+ent-Cotton = cotton
+
+ent-Durathread = durathread
+
 ent-GoliathHide = goliath hide
+
+ent-Gunpowder = gunpowder
 
 ent-MeatSheets = meat sheet
 
@@ -263,6 +271,8 @@ ent-Pyrotton = pyrotton
 ent-SharkMinnowTooth = sharkminnow tooth
 
 ent-SpaceCarpTooth = space carp tooth
+
+ent-WebSilk = silk
 
 ent-WoodPlank = wood plank
 
@@ -273,6 +283,28 @@ ent-MetalRod = rods
 # From: Stacks/Materials/Sheets/glass.yml
 
 ent-ClockworkGlass = clockwork glass
+
+ent-Glass = glass
+
+ent-PlasmaGlass = plasma glass
+
+ent-ReinforcedGlass = reinforced glass
+
+ent-ReinforcedPlasmaGlass = reinforced plasma glass
+
+ent-ReinforcedUraniumGlass = reinforced uranium glass
+
+ent-UraniumGlass = uranium glass
+
+# From: Stacks/Materials/Sheets/metal.yml
+
+ent-Brass = brass
+
+# From: Stacks/Materials/Sheets/other.yml
+
+ent-Plastic = plastic
+
+ent-Uranium = uranium
 
 # From: Stacks/power_stacks.yml
 

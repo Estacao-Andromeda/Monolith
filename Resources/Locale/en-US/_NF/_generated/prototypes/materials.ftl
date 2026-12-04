@@ -1,12 +1,8 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
-# Total prototypes: 5
+# Generated: 2026-12-03 14:33:08
+# Total prototypes: 4
 # ====================================================================
-
-# From: _NF/Entities/Materials/ore.yml
-
-ent-RawScrap = materials-raw-scrap
 
 # From: _NF/Entities/Objects/Misc/space_cash.yml
 

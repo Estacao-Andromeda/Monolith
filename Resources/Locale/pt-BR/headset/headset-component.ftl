@@ -24,4 +24,4 @@ chat-radio-freeport = Porto Livre
 chat-radio-handheld = Portátil
 chat-radio-binary = Binário
 chat-radio-xenoborg = Xenoborg
-chat-radio-mothership = Mothership
+chat-radio-mothership = Nave-mãe

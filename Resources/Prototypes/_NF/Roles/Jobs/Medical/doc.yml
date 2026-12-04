@@ -23,9 +23,10 @@
   displayWeight: 50 # Second from the top - mono: second from bottom
   canBeAntag: false
   accessGroups:
-  - AllAccessMono #Mono
+  - GeneralAccess
   access:
-  - ChiefMedicalOfficer #Mono
+  - Caelestinus
+  - CaelestinusCommand
   guides:
   - Caelestinus
   special:
@@ -58,4 +59,5 @@
     - BoxFolderMedicalDoctor
     - StationAdministrationConsoleFlatpack
     - PhoneInstrumentHigh
-    - CCHandheldOverwatchConsole
+    - CCHandheldOverwatchConsole # tracks caelestinus members
+    - MDHandheldOverwatchConsole # tracks anyone with the implant

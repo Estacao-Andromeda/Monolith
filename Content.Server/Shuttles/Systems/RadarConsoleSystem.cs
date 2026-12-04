@@ -1,6 +1,8 @@
 using System.Numerics;
+using Content.Server._Mono.Sensors;
 using Content.Server.UserInterface;
 using Content.Server.Shuttles.Components; // Frontier
+using Content.Shared._Mono.Sensors.Events;
 using Content.Shared.Shuttles.BUIStates;
 using Content.Shared.Shuttles.Components;
 using Content.Shared.Shuttles.Systems;
@@ -16,12 +18,14 @@ public sealed partial class RadarConsoleSystem : SharedRadarConsoleSystem
     [Dependency] private SharedTransformSystem _transform = default!; // Mono
     [Dependency] private ShuttleConsoleSystem _console = default!;
     [Dependency] private UserInterfaceSystem _uiSystem = default!;
+    [Dependency] private ShipSensorsSystem _sensors = default!; // Mono
 
     public override void Initialize()
     {
         base.Initialize();
         SubscribeLocalEvent<RadarConsoleComponent, ComponentStartup>(OnRadarStartup);
         SubscribeLocalEvent<RadarConsoleComponent, BoundUIOpenedEvent>(OnUIOpened); // Frontier
+        SubscribeLocalEvent<RadarConsoleComponent, SensorsConsoleRefreshEvent>(OnSensorsConsoleRefresh); // Mono
     }
 
     private void OnRadarStartup(EntityUid uid, RadarConsoleComponent component, ComponentStartup args)
@@ -35,6 +39,12 @@ public sealed partial class RadarConsoleSystem : SharedRadarConsoleSystem
         UpdateState(uid, component);
     }
     // End Frontier
+
+    // Mono
+    private void OnSensorsConsoleRefresh(EntityUid uid, RadarConsoleComponent component, SensorsConsoleRefreshEvent args)
+    {
+        UpdateState(uid, component);
+    }
 
     protected override void UpdateState(EntityUid uid, RadarConsoleComponent component)
     {
@@ -77,7 +87,9 @@ public sealed partial class RadarConsoleSystem : SharedRadarConsoleSystem
             state.HideTarget = component.HideTarget;
             // End Frontier
 
-            _uiSystem.SetUiState(uid, RadarConsoleUiKey.Key, new NavBoundUserInterfaceState(state));
+            var sensorsState = _sensors.BuildBuiState(uid); // Mono
+            _uiSystem.SetUiState(uid, RadarConsoleUiKey.Key,
+                new NavBoundUserInterfaceState(state, sensorsState)); // Mono
         }
     }
 

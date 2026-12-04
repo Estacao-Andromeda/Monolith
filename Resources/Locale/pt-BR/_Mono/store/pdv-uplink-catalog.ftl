@@ -115,6 +115,14 @@ uplink-pirate-chameleon-backpack-desc = Uma mochila com tecnologia camaleão int
 
 uplink-pirate-dna-scrambler-name = Implantador DNA Scrambler
 uplink-pirate-dna-scrambler-desc = Um implante relativamente raro que permite mudar completamente sua identidade uma vez.
+uplink-pirate-death-acidifier-name = Implante Acidificante de Morte
+uplink-pirate-death-acidifier-desc = Um implante que destruirá seu corpo e equipamento após sua morte, evitando que as propriedades do Sultão caiam nas mãos de hereges.
+
+uplink-pirate-microbomb-name = Implante de Microbomba
+uplink-pirate-microbomb-desc = Um implante que detonará seu corpo após sua morte. Retribuição instantânea contra o infiel que matou um membro da gloriosa Vanguarda do Sultão.
+
+uplink-pirate-macrobomb-name = Implante de Macrobomba
+uplink-pirate-macrobomb-desc = Entregue sua vida pelo Sultão e Sua glória!
 
 uplink-pirate-cash10000-name = 10.000 créditos
 uplink-pirate-cash10000-desc = Esse é meu garoto, você fez meu dia.
@@ -229,9 +237,6 @@ uplink-pirate-box-bulldog-ammo-desc = Uma caixa contendo 4 tambores de escopeta 
 uplink-pirate-box-bulldog-slug-ammo-name = Caixa de tambores de slugs calibre 12
 uplink-pirate-box-bulldog-slug-ammo-desc = Uma caixa contendo 4 tambores de escopeta calibre 12 com slugs.
 
-uplink-pirate-box-bulldog-balote-ammo-name = Caixa de tambores de slugs calibre 12
-uplink-pirate-box-bulldog-balote-ammo-desc = Uma caixa contendo 4 tambores de escopeta calibre 12 com slugs.
-
 uplink-pirate-box-smg-magazine-name = Caixa de carregadores de SMG 9x19mm
 uplink-pirate-box-smg-magazine-desc = Uma caixa cheia de 3 carregadores de SMG 9x19mm.
 
@@ -317,12 +322,6 @@ uplink-pirate-flashbanggrenade-desc = Uma granada que cria um clarão ofuscante.
 uplink-pirate-smokegrenade-name = Granada de Fumaça
 uplink-pirate-smokegrenade-desc = Uma granada que cria uma grande nuvem de fumaça, obscurecendo qualquer coisa dentro dela e escondendo-a de visores térmicos.
 
-uplink-pirate-flashbanggrenade-box-name = Caixa de Granadas Flashbang
-uplink-pirate-flashbanggrenade-box-desc = Uma caixa contendo 4 granadas flashbang.
-
-uplink-pirate-smokegrenade-box-name = Caixa de Granadas de Fumaça
-uplink-pirate-smokegrenade-box-desc = Uma caixa contendo 4 granadas de fumaça.
-
 uplink-pirate-c4-name = C-4
 uplink-pirate-c4-desc = Use para abrir paredes, dispor de corpos, quebrar equipamento ou anexar àquele animal de estimação que você não gosta. Vem com temporizador modificável com mínimo de 10 segundos de configuração.
 
@@ -337,15 +336,6 @@ uplink-pirate-empgrenade-box-desc = Uma caixa contendo 4 granadas EMP.
 
 uplink-pirate-empgrenade-name = Granada EMP
 uplink-pirate-empgrenade-desc = Uma granada portátil que emite um pulso de alta energia que interrompe eletrônicos e sistemas de energia em um raio moderadamente grande.
-
-uplink-pirate-incendiarygrenade-box-name = Caixa de Granadas Incendiárias
-uplink-pirate-incendiarygrenade-box-desc = Uma caixa contendo 4 granadas incendiárias.
-
-uplink-pirate-shrapnelgrenade-box-name = Caixa de Granadas de Estilhaço
-uplink-pirate-shrapnelgrenade-box-desc = Uma caixa contendo 4 granadas de estilhaço.
-
-uplink-pirate-explosivegrenade-box-name = Caixa de Granadas Explosivas
-uplink-pirate-explosivegrenade-box-desc = Uma caixa contendo 4 granadas explosivas.
 
 uplink-pirate-incendiarygrenade-name = Granada Incendiária
 uplink-pirate-incendiarygrenade-desc = Uma granada que libera um enxame de pelotas incendiárias.
@@ -365,7 +355,6 @@ uplink-pirate-syndisupersurplus-name = Caixa de Super Excedentes
 uplink-pirate-syndisupersurplus-desc = Contém uma quantidade enorme de bens importados de uma empresa apoiando a Dinastia Phaethon. Este item não é reembolsável, não discuta com nossos advogados.
 
 # Vouchers
-
 
 uplink-pdv-t0-voucher-name = Voucher de Nave PDV Tier 0
 uplink-pdv-t0-voucher-desc = Um voucher de uso único para qualquer nave pequena.

@@ -558,3 +558,9 @@ ent-CassetteTape = fita cassette
 
 ent-TapeRecorder = gravador de fita
     .desc = Tudo que disser nesse dispositivo pode e será usado contra você na corte de lei espacial.
+
+# traduzidos do merge 01122026 (restaurados de _generated)
+
+ent-Chitinid = Quitinídeo
+
+ent-Harpy = Harpia

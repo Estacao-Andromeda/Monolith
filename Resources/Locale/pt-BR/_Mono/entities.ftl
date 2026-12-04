@@ -10881,3 +10881,208 @@ ent-GeneticDatabaseMachineCircuitboard = placa de banco de dados genético
 
 ent-GeneticDatabaseServerFlatpack = flatpack de banco de dados genético
     .desc = Um flatpack usado para construir um banco de dados genético.
+
+
+# movido de _Mono/_generated/prototypes/ambientSpaceBiomes.ftl (merge 01122026)
+ent-CrocusBiomeJianghuiCity = Arredores de Jianghui
+    .desc = Infraestrutura recém-construída, já evacuada e em ruínas.
+ent-CrocusBiomeJianghuiIndustrial = Zona Industrial de Jianghui
+    .desc = Uma zona industrial nas latitudes superiores de Crocus.
+ent-CrocusBiomeJianghuiPort = Porto Industrial de Jianghui
+    .desc = Um dos pontos mais importantes das cadeias de suprimentos regionais.
+ent-CrocusBiomeUnderground = Subterrâneo de Jianghui
+
+
+# movido de _Mono/_generated/prototypes/bodys.ftl (merge 01122026)
+ent-Chimera = endoesqueleto de quimera
+ent-ChimeraBeast = endoesqueleto de quimera
+
+
+# movido de _Mono/_generated/prototypes/cargoProducts.ftl (merge 01122026)
+ent-AtmosphericsTEGCrate = caixote de TEG
+    .desc = Um conjunto completo de componentes do Gerador Termoelétrico em flatpack, pronto para uso
+
+
+# movido de _Mono/_generated/prototypes/companys.ftl (merge 01122026)
+ent-None = Nenhuma
+ent-PDVCivilian = Dinastia Phaethon
+ent-TSFCivilian = Federação Trans-Solariana
+
+
+# movido de _Mono/_generated/prototypes/crystallizerRecipes.ftl (merge 01122026)
+ent-Diamond = Diamante (1)
+ent-Iridite = Iridita (1)
+ent-Plasteel = Plastiaço (10)
+ent-PlasticRecipe = Plástico (10)
+ent-Plastitanium = Plastitânio (10)
+ent-Steel = Aço (10)
+
+
+# movido de _Mono/_generated/prototypes/guideEntrys.ftl (merge 01122026)
+ent-Economy = Componentes Industriais
+ent-Gamemodes = Modos de Jogo
+
+
+# movido de _Mono/_generated/prototypes/loadouts.ftl (merge 01122026)
+ent-MonoSecurityGuardAssaultBelt = cinturão de assalto
+ent-MonoSecurityGuardWebbing = suporte de segurança (preenchido)
+ent-ContractorSpecialGunAk502 = maleta de arma AK-502
+ent-ContractorSpecialGunAnaconda = maleta de arma anaconda
+ent-ContractorSpecialGunAnnie = maleta de arma annie
+ent-ContractorSpecialGunBandit = maleta de arma MR-3C bandit
+ent-ContractorSpecialGunBigLeady = maleta de arma big leady
+ent-ContractorSpecialGunEg4 = maleta de arma EG-4
+ent-ContractorSpecialGunEnforcer = maleta de arma enforcer
+ent-ContractorSpecialGunMalandro = maleta de arma RS-2 Malandro
+ent-ContractorSpecialGunMeLat = maleta de arma GS-008 MeLat
+ent-ContractorSpecialGunMla34 = maleta de arma inteligente MlA-34
+ent-ContractorSpecialGunMla73 = maleta de arma MlA-73
+ent-ContractorSpecialGunMla79 = maleta de LMG inteligente MlA-79
+ent-ContractorSpecialGunSmartSMG = maleta de arma inteligente abielle
+ent-ContractorSpecialGunVector45Acp = maleta de arma vector (.45 ACP)
+ent-ContractorSpecialGunVector9mm = maleta de arma vector (9mm)
+ent-ContractorSpecialGunVulcan = maleta de arma vulcan
+ent-ContractorSpecialGunWspr = maleta de arma WSPR
+ent-MercenaryClothingBeltSecurityEmpty = cinturão de segurança (vazio)
+ent-MMCRankAS = Segurança de Ativos
+ent-MMCRankCS = Segurança Corporativa
+ent-MMCRankSAS = Segurança de Ativos Sênior
+ent-PirateContractorClothingSkirtUniformRandomArmless = top colorido sem mangas e saia (aleatório)
+ent-PirateContractorClothingSkirtUniformRandomBra = sutiã colorido e saia (aleatório)
+ent-PirateContractorClothingSkirtUniformRandomShirt = top colorido com padrão e saia (aleatório)
+ent-PirateContractorClothingSkirtUniformRandomShorts = saia colorida (aleatório)
+ent-PirateContractorClothingSkirtUniformRandomStandard = top colorido e saia (aleatório)
+ent-PirateContractorClothingUniformJumpskirtBlackElegantDress = vestido preto elegante
+ent-PirateContractorClothingUniformJumpskirtBlueElegantDress = vestido azul elegante
+ent-PirateContractorClothingUniformJumpskirtBlueTurtleneckDress = vestido azul de gola alta
+ent-PirateContractorClothingUniformJumpskirtCyanStripedDress = vestido ciano listrado
+ent-PirateContractorClothingUniformJumpskirtGreenElegantDress = vestido verde elegante
+ent-PirateContractorClothingUniformJumpskirtGreenStripedDress = vestido verde listrado
+ent-PirateContractorClothingUniformJumpskirtGreenTurtleneckDress = vestido verde de gola alta
+ent-PirateContractorClothingUniformJumpskirtOrangeStripedDress = vestido laranja listrado
+ent-PirateContractorClothingUniformJumpskirtPinkStripedDress = vestido rosa listrado
+ent-PirateContractorClothingUniformJumpskirtPurpleElegantDress = vestido roxo elegante
+ent-PirateContractorClothingUniformJumpskirtPurpleTurtleneckDress = vestido roxo de gola alta
+ent-PirateContractorClothingUniformJumpskirtRedElegantDress = vestido vermelho elegante
+ent-PirateContractorClothingUniformJumpskirtRedStripedDress = vestido vermelho listrado
+ent-PirateContractorClothingUniformJumpskirtRedTurtleneckDress = vestido vermelho de gola alta
+ent-PirateContractorClothingUniformJumpskirtYellowOldDress = vestido amarelo velho
+ent-PirateContractorClothingUniformJumpskirtYellowTurtleneckDress = vestido amarelo de gola alta
+ent-PirateContractorClothingUniformRandomArmless = top colorido sem mangas e calças (aleatório)
+ent-PirateContractorClothingUniformRandomArmlessNoSkirt = macacão sem mangas (aleatório)
+ent-PirateContractorClothingUniformRandomPunkCroptop = macacão punk com top curto (aleatório)
+ent-PirateContractorClothingUniformRandomPunkCroptopShorts = top curto punk com shorts (aleatório)
+ent-PirateContractorClothingUniformRandomPunkTanktop = macacão punk com regata (aleatório)
+ent-PirateContractorClothingUniformRandomPunkTanktopShorts = regata punk com shorts (aleatório)
+ent-PirateContractorClothingUniformRandomShirt = top colorido com padrão e calças (aleatório)
+ent-PirateContractorClothingUniformRandomShorts = calças coloridas (aleatório)
+ent-PirateContractorClothingUniformRandomStandard = top colorido e calças (aleatório)
+ent-TsfClothingBeltUtilityEngineering = cinturão de utilidades (preenchido)
+ent-TsfClothingBeltUtilityEngineeringPro = cinturão de utilidades (pro) (preenchido)
+ent-TsfmcCombatWebbing = colete tático
+ent-TsfmcCombatWebbingLarge = colete tático grande
+ent-TsfmcCombatWebbingMedical = colete tático (médico)
+ent-USSPCombatWebbing = colete tático
+ent-USSPCombatWebbingLarge = colete tático grande
+ent-USSPCombatWebbingMedical = colete tático (médico)
+
+
+# movido de _Mono/_generated/prototypes/microwaveMealRecipes.ftl (merge 01122026)
+ent-RecipeBatteredResomi = receita de resomi empanado
+ent-RecipeBiscuitSimple = receita de biscoito simples
+ent-RecipeBoomRoachburger = receita de boomroachburger
+ent-RecipeCecropiMothRoachburger = receita de cecropimothroachburger
+ent-RecipeFriedChickenBucket = receita de balde de frango frito
+ent-RecipeFriedResomiBucket = receita de balde de resomi frito
+ent-RecipeImperiRoachburger = receita de imperiroachburger
+ent-RecipeleopardMothRoachburger = receita de leopardmothroachburger
+ent-RecipeLunarMothRoachburger = receita de lunarmothroachburger
+ent-RecipeMacaroni = receita de macarrão com queijo
+ent-RecipeMopRoachburger = receita de moproachburger
+ent-RecipeMustardMothRoachburger = receita de mustardmothroachburger
+ent-RecipeOwORoachburger = receita de oworoachburger
+
+
+# movido de _Mono/_generated/prototypes/palettes.ftl (merge 01122026)
+ent-ViperGroup = Grupo Viper
+
+
+# movido de _Mono/_generated/prototypes/sinkPorts.ftl (merge 01122026)
+ent-SpaceArtilleryFire = Disparar Armamento
+    .desc = Controla o mecanismo de disparo da artilharia espacial.
+
+
+# movido de _Mono/_generated/prototypes/stacks.ftl (merge 01122026)
+ent-FloorDarkSteelAlt = piso de aço escuro comercial
+ent-FloorGreySteelAlt = piso de aço cinza comercial
+ent-FloorSteelAlt = piso de aço comercial
+ent-FloorTileCatwalkHorizontal = piso de passarela horizontal
+ent-FloorTileCatwalkVertical = piso de passarela vertical
+ent-FloorTileDarkSteelMonoAlt = piso de aço escuro mono comercial
+ent-FloorTileGreySteelMonoAlt = piso de aço cinza mono comercial
+ent-FloorTileGrid = piso de grade de manutenção
+ent-FloorTileGridDark = piso de grade de manutenção escuro
+ent-FloorTileMaintMonoSterile = piso mono de manutenção estéril
+ent-FloorTileMaintSterile = piso de manutenção estéril
+ent-FloorTileSteelMonoAlt = piso de aço mono comercial
+ent-FloorTileTechMaintAlt = piso de manutenção mecânica
+ent-FloorTileTechmaintSterile = piso de manutenção técnica estéril
+
+
+# movido de _Mono/_generated/prototypes/tiles.ftl (merge 01122026)
+ent-LatticeHalfH = Lattice metade H
+ent-LatticeHalfTiltNESLower = Lattice inclinado NE-S inferior
+ent-LatticeHalfTiltNESUpper = Lattice inclinado NE-S superior
+ent-LatticeHalfTiltNEWLower = Lattice inclinado NE-W inferior
+ent-LatticeHalfTiltNEWUpper = Lattice inclinado NE-W superior
+ent-LatticeHalfTiltNWELower = Lattice inclinado NW-E inferior
+ent-LatticeHalfTiltNWEUpper = Lattice inclinado NW-E superior
+ent-LatticeHalfTiltNWSLower = Lattice inclinado NW-S inferior
+ent-LatticeHalfTiltNWSUpper = Lattice inclinado NW-S superior
+ent-LatticeHalfTiltSENLower = Lattice inclinado SE-N inferior
+ent-LatticeHalfTiltSENUpper = Lattice inclinado SE-N superior
+ent-LatticeHalfTiltSEWLower = Lattice inclinado SE-W inferior
+ent-LatticeHalfTiltSEWUpper = Lattice inclinado SE-W superior
+ent-LatticeHalfTiltSWELower = Lattice inclinado SW-E inferior
+ent-LatticeHalfTiltSWEUpper = Lattice inclinado SW-E superior
+ent-LatticeHalfTiltSWNLower = Lattice inclinado SW-N inferior
+ent-LatticeHalfTiltSWNUpper = Lattice inclinado SW-N superior
+ent-LatticeHalfV = Lattice metade V
+ent-LatticeWedgeE = Lattice cunha leste
+ent-LatticeWedgeN = Lattice cunha norte
+ent-LatticeWedgeS = Lattice cunha sul
+ent-LatticeWedgeW = Lattice cunha oeste
+ent-PlatingHalfH = Plating metade H
+ent-PlatingHalfTiltNESLower = Plating inclinado NE-S inferior
+ent-PlatingHalfTiltNESUpper = Plating inclinado NE-S superior
+ent-PlatingHalfTiltNEWLower = Plating inclinado NE-W inferior
+ent-PlatingHalfTiltNEWUpper = Plating inclinado NE-W superior
+ent-PlatingHalfTiltNWELower = Plating inclinado NW-E inferior
+ent-PlatingHalfTiltNWEUpper = Plating inclinado NW-E superior
+ent-PlatingHalfTiltNWSLower = Plating inclinado NW-S inferior
+ent-PlatingHalfTiltNWSUpper = Plating inclinado NW-S superior
+ent-PlatingHalfTiltSENLower = Plating inclinado SE-N inferior
+ent-PlatingHalfTiltSENUpper = Plating inclinado SE-N superior
+ent-PlatingHalfTiltSEWLower = Plating inclinado SE-W inferior
+ent-PlatingHalfTiltSEWUpper = Plating inclinado SE-W superior
+ent-PlatingHalfTiltSWELower = Plating inclinado SW-E inferior
+ent-PlatingHalfTiltSWEUpper = Plating inclinado SW-E superior
+ent-PlatingHalfTiltSWNLower = Plating inclinado SW-N inferior
+ent-PlatingHalfTiltSWNUpper = Plating inclinado SW-N superior
+ent-PlatingHalfV = Plating metade V
+ent-PlatingWedgeE = Plating cunha leste
+ent-PlatingWedgeN = Plating cunha norte
+ent-PlatingWedgeS = Plating cunha sul
+ent-PlatingWedgeW = Plating cunha oeste
+ent-LatticeCornerNE = Canto NE de Lattice
+ent-LatticeCornerNW = Canto NW de Lattice
+ent-LatticeCornerSE = Canto SE de Lattice
+ent-LatticeCornerSW = Canto SW de Lattice
+ent-PlatingCornerNE = Canto NE de Plating
+ent-PlatingCornerNW = Canto NW de Plating
+ent-PlatingCornerSE = Canto SE de Plating
+ent-PlatingCornerSW = Canto SW de Plating
+
+# traduzidos do merge 01122026 (restaurados de _generated)
+
+ent-ContractorBoombox = caixa de som
