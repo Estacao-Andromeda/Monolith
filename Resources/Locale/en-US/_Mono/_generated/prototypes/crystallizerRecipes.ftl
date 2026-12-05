@@ -1,7 +1,7 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
-# Total prototypes: 6
+# Generated: 2026-12-03 14:33:08
+# Total prototypes: 7
 # ====================================================================
 
 # From: _Mono/Atmospherics/crystallizer.yml
@@ -17,4 +17,6 @@ ent-Plasteel = Plasteel (10)
 ent-PlasticRecipe = Plastic (10)
 
 ent-Plastitanium = Plastitanium (10)
+
+ent-Steel = Steel (10)
 

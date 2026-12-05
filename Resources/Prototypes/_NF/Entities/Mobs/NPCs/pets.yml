@@ -88,7 +88,7 @@
     factions:
       - Cat
      # - PirateNF Stupid cat too old to fight, also forgot he is a pirate.
-  - type: PirateAccent
+  # - type: PirateAccent
   - type: Speech
     audioParams:
       volume: -2
@@ -160,7 +160,7 @@
       path: /Audio/_NF/Animals/nfsdcat_meow.ogg
   - type: PirateBountyItem
     id: Cappy
-  - type: SouthernAccent
+  # - type: SouthernAccent
   - type: Company
     companyName: TSF
   - type: SurgeryTarget # Shitmed
@@ -168,7 +168,34 @@
     interfaces:
       enum.SurgeryUIKey.Key: # Shitmed
         type: SurgeryBui
-
+  - type: contextualSpeech
+    triggers:
+      Eating:
+        dataset: CappyEating
+        speechChance: 0.15
+      PickedUp:
+        dataset: CappyPickedUp
+        speechChance: 0.15
+      Thrown:
+        dataset: CappyThrown
+        speechChance: 0.5
+      Drinking:
+        dataset: CappyDrinking
+        speechChance: 0.15
+      Critical:
+        dataset: CappyCritical
+        speechChance: 1
+      Dead:
+        dataset: CappyDeath
+        speechChance: 1
+      Revived:
+        dataset: CappyRevived
+        speechChance: 1
+      Examined:
+        dataset: CappyExamined
+        ghostDataset: CappyGhostExamined
+        speechChance: 0.15
+        
 - type: entity
   name: El Capo
   parent: [NFMobPet, MobBingusGhost]
@@ -229,7 +256,7 @@
     despawnIfOffLinkedGrid: false
     addComponentsOnDeath: []
     removeComponentsOnDeath: []
-  - type: CavemanAccent
+  # - type: CavemanAccent
 
 - type: entity
   name: Mistake

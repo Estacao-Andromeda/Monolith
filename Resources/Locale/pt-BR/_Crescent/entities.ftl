@@ -122,3 +122,29 @@ ent-HardpointMissileSuperheavy = encaixe de míssil superpesado
 
 ent-HardpointMissileSuperlight = encaixe de míssil superleve
     .desc = { ent-BaseHardpoint.desc }
+
+
+# movido de _Crescent/_generated/prototypes/ambientSpaceBiomes.ftl (merge 01122026)
+ent-BiomeClusterA = INSO-357k
+    .desc = Um cemitério estelar de carcaças e rochas à deriva.
+ent-BiomeDefault = Espaço Inexplorado
+ent-BiomeExpedition = Expedição
+    .desc = Terras inexploradas.
+ent-BiomeFarReachesI = Nuvem Externa I
+    .desc = Você sente que os asteroides estão se movendo mesmo quando você não está. Ou te observando. Ou ambos.
+ent-BiomeFarReachesII = Nuvem Externa II
+    .desc = Não há mais nada tão longe assim. Ou pelo menos é isso que você vai acabar desejando.
+ent-BiomeFarReachesIII = Nuvem Externa III
+    .desc = Coisas que deveriam rastejar aprenderam a andar.
+ent-BiomeFarReachesIV = Nuvem Externa IV
+    .desc = Será que realmente vale a pena?
+ent-BiomeFTL = Hiperespaço
+    .desc = Montado no cavalo pálido, com o Inferno às suas costas.
+ent-BiomeInnerRing = Região Interna de Colossus
+    .desc = Espaço civilizado. As constelações vistas daqui estão gravadas na sua memória.
+ent-BiomeMiddleRing = Rubicon Interno
+    .desc = Uma coroa de riqueza, oportunidades e possivelmente perigo.
+ent-BiomeOuterRing = Nuvem Intersticial
+    .desc = Além do Rubicon interno. O tráfego de rádio diminui e as estrelas ficam mais fracas.
+ent-BiomeWilds = Aglomerado de Asteroides LINEAR-21
+    .desc = Uma extensão oceânica de riquezas de regolito. Formas ocasionalmente estremecem nos sensores.

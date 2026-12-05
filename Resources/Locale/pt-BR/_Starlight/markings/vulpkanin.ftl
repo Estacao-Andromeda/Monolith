@@ -1,0 +1,25 @@
+marking-PawSocks-pawsocks = Meias de Patas
+marking-PawSocks = Meias de Patas
+marking-PawSocksFeet = Meias de Patas (Pés)
+marking-PawSocksFeet-pawsocks_feet = Meias de Patas
+marking-PawSocksLegs = Meias de Patas (Pernas)
+marking-PawSocksLegs-pawsocks_legs = Meias de Patas
+marking-PawSocksHands = Meias de Patas (Mãos)
+marking-PawSocksHands-pawsocks_hands = Meias de Patas
+marking-PawSocksArms = Meias de Patas (Braços)
+marking-PawSocksArms-pawsocks_arms = Meias de Patas
+
+marking-VulpTailVulpFadeAnimated = Vulpkanin (Desvanecido, Animado)
+marking-VulpTailVulpFadeAnimated-vulp-wagging = Cauda Desvanecida (Animada)
+marking-VulpTailFluffyAnimated = Vulpkanin Fofo (Animado)
+marking-VulpTailFluffyAnimated-fluffy-wagging = Cauda Fofa (Animada)
+marking-VulpTailCoyoteAnimated = Vulpkanin Coiote (Animado)
+marking-VulpTailCoyoteAnimated-coyote-wagging = Cauda de Coiote (Animada)
+marking-VulpTailVulpAnimated = Vulpkanin (Animado)
+marking-VulpTailVulpAnimated-vulp-wagging = Cauda de Vulpkanin (Animada)
+marking-VulpTailLongAnimated = Vulpkanin Longo (Longo, Animado)
+marking-VulpTailLongAnimated-long-wagging = Cauda Longa (Animada)
+marking-VulpTailHuskyAnimated = Vulpkanin Husky (Animado)
+marking-VulpTailHuskyAnimated-husky-wagging = Cauda de Husky (Animada)
+marking-VulpTailFennecAnimated = Vulpkanin Feneco (Animado)
+marking-VulpTailFennecAnimated-fennec-wagging = Cauda de Feneco (Animada)

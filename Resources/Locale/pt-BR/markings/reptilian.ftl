@@ -39,6 +39,23 @@ marking-LizardTailLTiger = Cauda De Lagarto (Listras De Tigre Claras)
 marking-LizardTailDTiger-tail_dtiger = Cauda De Lagarto (Listras De Tigre Escuras)
 marking-LizardTailDTiger = Cauda De Lagarto (Listras De Tigre Escuras)
 
+# Mono start
+
+marking-LizardTailSmoothAnimated-tail_smooth_primary = Cauda De Lagarto
+marking-LizardTailSmoothAnimated-tail_smooth_secondary = Tom Inferior
+marking-LizardTailSmoothAnimated = Cauda De Lagarto (Lisa, Animada)
+
+marking-LizardTailSpikesAnimated-tail_spikes = Cauda De Lagarto (Espinhosa)
+marking-LizardTailSpikesAnimated = Cauda De Lagarto (Espinhosa, Animada)
+
+marking-LizardTailLTigerAnimated-tail_ltiger = Cauda De Lagarto (Listras De Tigre Claras)
+marking-LizardTailLTigerAnimated = Cauda De Lagarto (Listras De Tigre Claras, Animada)
+
+marking-LizardTailDTigerAnimated-tail_dtiger = Cauda De Lagarto (Listras De Tigre Escuras)
+marking-LizardTailDTigerAnimated = Cauda De Lagarto (Listras De Tigre Escuras, Animada)
+
+# Mono end
+
 marking-LizardSnoutRound-snout_round = Focinho De Lagarto (Redondo)
 marking-LizardSnoutRound = Focinho De Lagarto (Redondo)
 

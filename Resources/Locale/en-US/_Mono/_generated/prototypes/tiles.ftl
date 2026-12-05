@@ -1,22 +1,8 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
-# Total prototypes: 74
+# Generated: 2026-12-03 14:33:08
+# Total prototypes: 53
 # ====================================================================
-
-# From: _Mono/Turf/beestation_tiles.yml
-
-ent-FloorDarkAlt = tiles-dark-floor-commercial
-
-ent-FloorDarkMonoAlt = tiles-dark-floor-mono-commercial
-
-ent-FloorSteelAltGrey = tiles-grey-floor-commercial
-
-ent-FloorSteelMonoAlt = tiles-steel-floor-mono-commercial
-
-ent-FloorSteelMonoAltGrey = tiles-grey-floor-mono-commercial
-
-ent-FloorTechMaintAlt = tiles-techmaint-floor-mechanical
 
 # From: _Mono/Turf/generated.yml
 
@@ -108,28 +94,6 @@ ent-PlatingWedgeS = south wedge plating
 
 ent-PlatingWedgeW = west wedge plating
 
-# From: _Mono/Turf/planet.yml
-
-ent-FloorConcreteCrocus = tiles-concrete-crocus
-
-ent-FloorConcreteMonoCrocus = tiles-concrete-mono-crocus
-
-ent-FloorConcreteSmoothCrocus = tiles-concrete-smooth-crocus
-
-ent-FloorPlanetCrocusBedrock = tiles-bedrock-crocus
-
-ent-FloorPlanetDirtCrocus = tiles-dirt-crocus
-
-ent-FloorPlanetDirtCrocusNoEdge = tiles-dirt-crocus
-
-ent-FloorPlanetGrassCrocus = tiles-grass-crocus
-
-ent-FloorPlanetGrassCrocusNoEdge = tiles-grass-crocus
-
-ent-FloorPlanetRedGrassCrocus = tiles-redgrass-crocus
-
-ent-FloorPlanetRedGrassCrocusNoEdge = tiles-redgrass-crocus
-
 # From: _Mono/Turf/plating.yml
 
 ent-DebugLatticeRadarHalfWidth = debug radar half width lattice
@@ -149,16 +113,4 @@ ent-PlatingCornerNW = NW plating
 ent-PlatingCornerSE = SE plating
 
 ent-PlatingCornerSW = SW plating
-
-# From: _Mono/Turf/shiptest_tiles.yml
-
-ent-FloorMaintGrid = tiles-maint-floor-grid
-
-ent-FloorMaintGridDark = tiles-maint-floor-grid-dark
-
-ent-FloorMaintMonoSterile = tiles-maint-floor-sterile-mono
-
-ent-FloorMaintSterile = tiles-maint-floor-sterile
-
-ent-FloorTechMaintSterile = tiles-techmaint-floor-sterile
 

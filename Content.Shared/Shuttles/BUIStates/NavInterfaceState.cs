@@ -1,3 +1,4 @@
+using Content.Shared._Mono.Sensors;
 using Robust.Shared.Map;
 using Robust.Shared.Serialization;
 using System.Numerics;
@@ -61,6 +62,12 @@ public sealed class NavInterfaceState
     public bool HideTarget = true;
     // End Frontier fields
 
+    // Mono
+    public SensorsBuiState? Sensors;
+
+    // Mono
+    public RadarLockStateDto? Lock;
+
     public NavInterfaceState(
         float maxRange,
         NetCoordinates? coordinates,
@@ -70,9 +77,11 @@ public sealed class NavInterfaceState
         Vector2? target, // Frontier
         NetEntity? targetEntity, // Frontier
         bool hideTarget, // Frontier
-        Dictionary<string, string>? networkPortNames = null) // Mono
+        Dictionary<string, string>? networkPortNames = null, // Mono
+        SensorsBuiState? sensors = null, // Mono
+        RadarLockStateDto? lockState = null) // Mono
+
     {
-        MaxRange = maxRange;
         Coordinates = coordinates;
         Angle = angle;
         Docks = docks;
@@ -81,6 +90,8 @@ public sealed class NavInterfaceState
         TargetEntity = targetEntity; // Frontier
         HideTarget = hideTarget; // Frontier
         NetworkPortNames = networkPortNames ?? new Dictionary<string, string>(); // Mono
+        Sensors = sensors; // Mono
+        Lock = lockState; // Mono
     }
 }
 

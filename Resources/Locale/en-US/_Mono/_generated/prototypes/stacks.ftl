@@ -1,8 +1,30 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
-# Total prototypes: 14
+# Generated: 2026-12-03 14:33:08
+# Total prototypes: 21
 # ====================================================================
+
+# From: _Mono/Entities/Objects/Economy/EconomyMaterials/copper.yml
+
+ent-Copper = copper
+
+# From: _Mono/Entities/Objects/Economy/EconomyMaterials/iridite_proccessing.yml
+
+ent-IriditeSlag = iridite slag
+
+# From: _Mono/Entities/Objects/Economy/EconomyMaterials/lithium.yml
+
+ent-Lithium = lithium
+
+# From: _Mono/Stacks/Materials/Sheets/sheets.yml
+
+ent-PdvComposite = adamantite
+
+ent-Pyrogel = pyrogel
+
+ent-UraniumDepleted = depleted uranium
+
+ent-UraniumFissile = fissile uranium
 
 # From: _Mono/Turf/items.yml
 

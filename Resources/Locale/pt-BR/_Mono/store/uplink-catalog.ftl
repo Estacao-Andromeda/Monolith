@@ -34,6 +34,9 @@ uplink-iff-console-flatpack-desc = Um flatpack para um computador que obfuscará
 uplink-underground-codespeak-translator-implanter-name = Implante de Linguagem Codificada
 uplink-underground-codespeak-translator-implanter-desc = Um implante que permite o usuário a entender e falar a Linguagem Codificada Underground. Para trazer novos membros ao mercado negro.
 
+uplink-organ-nosske-eien-nvgeyes-name = Olhos Cibernéticos de Visão Noturna Nosske-Eien
+uplink-organ-nosske-eien-nvgeyes-desc = Um par de olhos com capacidades de visão noturna semelhantes a sistemas de visão noturna de 3ª geração. Enviado ao mercado negro após um ataque cibernético aos servidores da Nosske-Eien.
+
 # ullman stuff
 
 uplink-ullman-pilot-name = Traje de Vácuo de Piloto U.I.

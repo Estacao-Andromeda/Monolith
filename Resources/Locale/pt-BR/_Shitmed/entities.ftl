@@ -368,3 +368,16 @@ ent-AutodocSyndieCircuitboard = {ent-AutodocCircuitboard}
     .desc = {ent-AutodocCircuitboard.desc}
     .suffix = Syndie.
 
+
+
+# movido de _Shitmed/_generated/prototypes/bodys.ftl (merge 01122026)
+ent-SpaceDragon = dragão espacial
+ent-LaserRaptor = dragão espacial
+ent-Monkey = Macaco
+ent-SpaceCobra = cobra espacial
+
+# traduzidos do merge 01122026 (restaurados de _generated)
+
+ent-Carp = carpa
+
+ent-Goliath = golias

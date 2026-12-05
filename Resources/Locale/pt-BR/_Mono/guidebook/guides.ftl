@@ -13,6 +13,7 @@ guide-entry-gunnery = Artilharia Naval
 guide-entry-ballistics = Cinéticos
 guide-entry-energy = Energia
 guide-entry-missiles = Mísseis
+guide-entry-emcon = EMCON
 
 # Guias genéricos
 guide-entry-misc = Diversos
@@ -39,21 +40,3 @@ guide-entry-s2mechs = Mechas da Série 2
 guide-entry-s4mechs = Mechas da Série 4
 
 # Faltando no Upstream
-guide-entry-beginnersguide = Guia do Iniciante
-guide-entry-factions = Facções
-guide-entry-tsfmc = TSFMC
-guide-entry-pdv = PDV
-guide-entry-smuggling = Contrabandeio
-guide-entry-tsfmc-sop = P.O.P
-guide-entry-tsfmc-structure = Estrutura
-guide-entry-tsfmc-brigade = 21ª Brigada
-guide-entry-tsfmc-ranks = Ranques
-guide-entry-tsfmc-culture = Cultura
-guide-entry-ussp = USSP
-guide-entry-ussp-sop = P.O.P
-guide-entry-ussp-overview = União Soviética de Planetas Socialistas
-guide-entry-vg = Grupo Víbora
-guide-entry-mmc = Mieyo Manufacturing Concern
-guide-entry-caelestinus = Caelestinus
-guide-entry-basiclore = Lore
-guide-entry-timeline = História Resumida

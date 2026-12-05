@@ -2,16 +2,16 @@
 - type: vessel
   id: TSFNPolaris
   parent: BaseVesselIFFDisabled
-  name: vessel-Polaris-name # Andromeda: Localizar nome e descrição de nave
-  description: vessel-Polaris-desc # Andromeda: Localizar nome e descrição de nave
+  name: vessel-TSFNPolaris-name
+  description: vessel-TSFNPolaris-desc
   limit: 2
   hyperwarLimit: 3
   hyperwarTimelock: 3600
   price: 500000
-  purchasable: false # voucher only - t2
-  category: Medium
+  purchasable: false # voucher only - t3
+  category: Large
   group: Security
-  access: Security
+  access: Tsfmc
   shuttlePath: /SharedMaps/_Mono/Shuttles/TSF/polaris.yml
   guidebookPage: Null
   class:

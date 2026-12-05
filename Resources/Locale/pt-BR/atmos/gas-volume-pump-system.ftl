@@ -1,2 +1,2 @@
 # Examine Text
-gas-volume-pump-system-examined =o Bomba é conjunto para [color={$statusColor}]{$taxa} liters/sec[/color].
+gas-volume-pump-system-examined = A bomba está ajustada para [color={$statusColor}]{$rate} litros por segundo[/color].

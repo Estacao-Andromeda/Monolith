@@ -1,22 +1,20 @@
 - type: vessel
   id: KortikR
   parent: BaseVesselIFFDisabled
-  # Andromeda start: Localize ship name and desc
-  name: vessel-KortikR-name
-  description: vessel-KortikR-desc
-  # Andromeda end
-  limit: 2
-  hyperwarLimit: 3
+  name: vessel-KortikR-name # Andromeda start: Localize ship name and desc
+  description: vessel-KortikR-desc # Andromeda start: Localize ship name and desc
+  limit: 4
+  hyperwarLimit: 8
   hyperwarTimelock: 3600
   price: 500000
-  purchasable: false # Voucher only - T3
+  purchasable: false # Voucher only - T2
   category: Large
   group: BlackMarket
   shuttlePath: /SharedMaps/_Mono/Shuttles/PDV/kortik_r.yml
   guidebookPage: Null
   class:
   - Brawler
-  - Frigate
+  - Corvette
   engine:
   - AME
 

@@ -1097,7 +1097,7 @@
     raffle:
       settings: short
   - type: GhostTakeoverAvailable
-  - type: BarkAccent
+  # - type: BarkAccent # Andromeda: Desativa sotaques até serem consertados ou traduzidos
   - type: Speech
     speechSounds: Dog
     speechVerb: SmallMob
@@ -1123,5 +1123,7 @@
       path: /Audio/Animals/dog_bark1.ogg
     hidden: true
     damage:
-      groups:
-        Brute: 1
+      types:
+        Blunt: 0.33
+        Slash: 0.33
+        Piercing: 0.34

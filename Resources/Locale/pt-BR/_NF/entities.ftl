@@ -13429,3 +13429,254 @@ ent-RadioImplantCivilian = implante de rádio civíl
 
 ent-RadioImplantTsf = implante de rádio TSF
     .desc = Esse implante concede acesso ao canal TSF sem um headset.
+
+
+# movido de _NF/_generated/prototypes/cargoProducts.ftl (merge 01122026)
+ent-CargoBarrel = barril (vazio)
+ent-CargoBarrelAluminium = barril de alumínio
+ent-CargoBarrelCarbon = barril de carbono
+ent-CargoBarrelChlorine = barril de cloro
+ent-CargoBarrelCopper = barril de cobre
+ent-CargoBarrelDiethylamine = barril de dietilamina
+ent-CargoBarrelEthanol = barril de etanol
+ent-CargoBarrelFluorine = barril de flúor
+ent-CargoBarrelGold = barril de ouro
+ent-CargoBarrelHydrogen = barril de hidrogênio
+ent-CargoBarrelIodine = barril de iodo
+ent-CargoBarrelIron = barril de ferro
+ent-CargoBarrelLithium = barril de lítio
+ent-CargoBarrelMercury = barril de mercúrio
+ent-CargoBarrelNitrogen = barril de nitrogênio
+ent-CargoBarrelOil = barril de óleo
+ent-CargoBarrelOxygen = barril de oxigênio
+ent-CargoBarrelPhosphorus = barril de fósforo
+ent-CargoBarrelPotassium = barril de potássio
+ent-CargoBarrelRadium = barril de rádio
+ent-CargoBarrelSilicon = barril de silício
+ent-CargoBarrelSilver = barril de prata
+ent-CargoBarrelSodium = barril de sódio
+ent-CargoBarrelSugar = barril de açúcar
+ent-CargoBarrelSulfur = barril de enxofre
+ent-CargoBarreSpaceCleaner = barril de limpador espacial
+
+
+# movido de _NF/_generated/prototypes/loadouts.ftl (merge 01122026)
+ent-ContractorClothingBeltChaplainSashFilled = faixa de capelão (preenchido)
+ent-ContractorClothingBeltChefFilled = cinturão de chef (preenchido)
+ent-ContractorClothingBeltMedicalEMTFilled = cinturão de socorrista (preenchido)
+ent-ContractorClothingBeltMedicalFilled = cinturão médico (preenchido)
+ent-ContractorClothingBeltPilotFilled = cintilhões de piloto (preenchido)
+ent-ContractorClothingBeltPlantFilled = cinturão botânico (preenchido)
+ent-ContractorClothingBeltPunkRandomized = cinturão punk (aleatório)
+ent-ContractorClothingBeltPunkRandomizedFilled = cinturão punk (aleatório, preenchido)
+ent-ContractorClothingBeltSalvageWebbingFilledNF = equipamento de salvagem (preenchido)
+ent-ContractorClothingBeltSheathFilled = bainha de sabre (com sabre)
+ent-ContractorClothingBeltUtilityFilled = cinturão de utilidades (preenchido)
+ent-ContractorStampsApprovedDenied = carimbos de aprovado e negado
+    .desc = Um par de carimbos usado para revisar formulários.
+ent-ContractorClothingEyesPunkGoggles = óculos punk (aleatório)
+ent-ContractorClothingEyesPunkInfoShades = óculos de informação punk (aleatório)
+ent-ContractorClothingMaskPunkHalf = meia-máscara punk (aleatório)
+ent-ContractorBriefcaseBrownFilled = bolsa marrom (vazia)
+ent-ContractorEmotionalPetCarrier = animal de estimação de apoio emocional
+ent-ContractorToolboxEmergency = caixa de ferramentas de emergência (vazia)
+ent-ContractorToolboxMechanical = caixa de ferramentas mecânica (vazia)
+ent-ContractorBikeHornImplanter = implantador de buzina de bicicleta
+ent-ContractorLightImplanter = implantador de luz
+ent-ContractorMedicalTrackingImplanter = implantador de rastreamento médico
+ent-ContractorSadTromboneImplanter = implantador de trombone triste
+ent-ContractorClothingSkirtUniformRandomArmless = top colorido sem mangas e saia (aleatório)
+ent-ContractorClothingSkirtUniformRandomBra = sutiã colorido e saia (aleatório)
+ent-ContractorClothingSkirtUniformRandomShirt = top colorido com padrão e saia (aleatório)
+ent-ContractorClothingSkirtUniformRandomShorts = saia colorida (aleatório)
+ent-ContractorClothingSkirtUniformRandomStandard = top colorido e saia (aleatório)
+ent-ContractorClothingUniformDrakeIndustriesHauler = macacão de carregador
+ent-ContractorClothingUniformJumpskirtBlackElegantDress = vestido preto elegante
+ent-ContractorClothingUniformJumpskirtBlueElegantDress = vestido azul elegante
+ent-ContractorClothingUniformJumpskirtBlueTurtleneckDress = vestido azul de gola alta
+ent-ContractorClothingUniformJumpskirtCyanStripedDress = vestido ciano listrado
+ent-ContractorClothingUniformJumpskirtGreenElegantDress = vestido verde elegante
+ent-ContractorClothingUniformJumpskirtGreenStripedDress = vestido verde listrado
+ent-ContractorClothingUniformJumpskirtGreenTurtleneckDress = vestido verde de gola alta
+ent-ContractorClothingUniformJumpskirtOrangeStripedDress = vestido laranja listrado
+ent-ContractorClothingUniformJumpskirtPinkStripedDress = vestido rosa listrado
+ent-ContractorClothingUniformJumpskirtPurpleElegantDress = vestido roxo elegante
+ent-ContractorClothingUniformJumpskirtPurpleTurtleneckDress = vestido roxo de gola alta
+ent-ContractorClothingUniformJumpskirtRedElegantDress = vestido vermelho elegante
+ent-ContractorClothingUniformJumpskirtRedStripedDress = vestido vermelho listrado
+ent-ContractorClothingUniformJumpskirtRedTurtleneckDress = vestido vermelho de gola alta
+ent-ContractorClothingUniformJumpskirtYellowOldDress = vestido amarelo velho
+ent-ContractorClothingUniformJumpskirtYellowTurtleneckDress = vestido amarelo de gola alta
+ent-ContractorClothingUniformRandomArmless = top colorido sem mangas e calças (aleatório)
+ent-ContractorClothingUniformRandomArmlessNoSkirt = macacão sem mangas (aleatório)
+ent-ContractorClothingUniformRandomPunkCroptop = macacão punk com top curto (aleatório)
+ent-ContractorClothingUniformRandomPunkCroptopShorts = top curto punk com shorts (aleatório)
+ent-ContractorClothingUniformRandomPunkTanktop = macacão punk com regata (aleatório)
+ent-ContractorClothingUniformRandomPunkTanktopShorts = regata punk com shorts (aleatório)
+ent-ContractorClothingUniformRandomShirt = top colorido com padrão e calças (aleatório)
+ent-ContractorClothingUniformRandomShorts = calças coloridas (aleatório)
+ent-ContractorClothingUniformRandomStandard = top colorido e calças (aleatório)
+ent-ContractorClothingOuterCoatBomberRandomized = jaqueta punk (aleatório)
+ent-ContractorClothingShoesBootsPunkRandomized = botas punk (aleatório)
+ent-ContractorBoxSurvivalNFNitrogenExtended = caixa de sobrevivência de nitrogênio estendido
+ent-ContractorBoxSurvivalNFOxygenExtended = caixa de sobrevivência de oxigênio estendido
+ent-ContractorBoxSurvivalNFVaporExtended = caixa de sobrevivência de vapor d'água estendido
+ent-ContractorBible = bíblia e implantador de fé
+    .desc = Para o aspirante a capelão. Realize milagres, faça proselitismo e aumente seu rebanho.
+ent-ContractorKoboldCubeWrapped = cubo de kobold
+    .desc = Desembrulhe isso para pegar um cubo de kobold.
+ent-ContractorMimePowersImplanter = implantador de voto de mímico
+    .desc = Para o aspirante a mímico. Faça seu voto hoje.
+ent-ContractorMonkeyCubeWrapped = cubo de macaco
+    .desc = Desembrulhe isso para pegar um cubo de macaco.
+ent-MercenaryClothingOuterArmorPunkRandomized = colete tático punk (aleatório)
+ent-MercenaryClothingShoesMagMercenary = botas magnéticas de mercenário (vazias)
+ent-MercenaryClothingShoesMagSecurity = botas magnéticas de segurança (vazias)
+ent-BrigmedicClothingBeltBrigmedicWebbing = cintilhões da TSFMC (preenchido)
+ent-NfsdWebbing = cintilhões da TSFMC (preenchido)
+ent-NfsdBoxSurvivalNfsdNitrogen = caixa de sobrevivência de nitrogênio estendido
+ent-NfsdBoxSurvivalNfsdOxygen = caixa de sobrevivência de oxigênio estendido
+ent-NfsdBoxSurvivalNfsdVapor = caixa de sobrevivência de vapor d'água estendido
+
+
+# movido de _NF/_generated/prototypes/materials.ftl (merge 01122026)
+ent-FuelGradeBananium = banânio combustível
+ent-FuelGradePlasma = plasma combustível
+ent-FuelGradeUranium = urânio combustível
+
+
+# movido de _NF/_generated/prototypes/microwaveMealRecipes.ftl (merge 01122026)
+ent-RecipeAppleHoneyDutchBaby = torta de maçã com mel e streusel
+ent-RecipeAppleStrudelBite = mordida de strudel de maçã
+ent-RecipeAvocadoSalad = receita de salada de abacate
+ent-RecipeAvocadoSushi = receita de sushi de abacate
+ent-RecipeAvocadoToast = receita de torrada de abacate
+ent-RecipeBasicNoodles = macarrão básico
+ent-RecipeBatteredChicken = receita de frango empanado
+ent-RecipeBatteredChickenCutlet = receita de filé de frango empanado
+ent-RecipeBatteredCuredCarp = receita de peixe empanado
+ent-RecipeBreakfastBagel = receita de bagel de café da manhã
+ent-RecipeBreakfastBagelPoppy = receita de bagel de café da manhã de semente de papoula
+ent-RecipeBurgerBlack = receita de hambúrguer bonito preto
+ent-RecipeBurgerBlue = receita de hambúrguer bonito azul
+ent-RecipeBurgerGreen = receita de hambúrguer bonito verde
+ent-RecipeBurgerOrange = receita de hambúrguer bonito laranja
+ent-RecipeBurgerPurple = receita de hambúrguer bonito roxo
+ent-RecipeBurgerRed = receita de hambúrguer bonito vermelho
+ent-RecipeBurgerWhite = receita de hambúrguer bonito branco
+ent-RecipeBurgerYellow = receita de hambúrguer bonito amarelo
+ent-RecipeCarpSushi = receita de sushi de carpa
+ent-RecipeCatCrispy = receita de gato crocante
+ent-RecipeClurgerBurger = receita de clurger
+ent-RecipeCottonSalad = receita de salada de algodão
+ent-RecipeCucumberSandwich = receita de sanduíche de pepino
+ent-RecipeCuredCarp = filé de peixe cru
+ent-RecipeCuredCarpSushi = receita de sushi de peixe fresco
+ent-RecipeDonutApple = receita de donut de maçã
+ent-RecipeDonutBluePumpkin = receita de donut de abóbora azul
+ent-RecipeDonutBungo = receita de donut de bungo
+ent-RecipeDonutCaramel = receita de donut de caramelo
+ent-RecipeDonutChaos = receita de donut caos
+ent-RecipeDonutChocolate = receita de donut de chocolate
+ent-RecipeDonutHomer = receita de donut
+ent-RecipeDonutJellyApple = receita de donut de geleia de maçã
+ent-RecipeDonutJellyBluePumpkin = donut de geleia de abóbora azul
+ent-RecipeDonutJellyBungo = donut de geleia de bungo
+ent-RecipeDonutJellyCaramel = receita de donut de geleia de caramelo
+ent-RecipeDonutJellyChocolate = receita de donut de geleia de chocolate
+ent-RecipeDonutJellyHomer = receita de donut de geleia
+ent-RecipeDonutJellyMatcha = donut de geleia de matcha
+ent-RecipeDonutJellyPink = receita de donut de geleia rosa
+ent-RecipeDonutJellySpaceman = receita de donut de geleia de astronauta
+ent-RecipeDonutJellySweetpea = donut de geleia de ervilha doce
+ent-RecipeDonutMatcha = receita de donut de matcha
+ent-RecipeDonutMeat = receita de donut de carne
+ent-RecipeDonutPink = receita de donut rosa
+ent-RecipeDonutSpacemen = receita de donut de astronauta
+ent-RecipeDonutSweetpea = receita de donut de ervilha doce
+ent-RecipeDonutUncookedJelly = receita de donut de geleia não cozido
+ent-RecipeDragonOmelette = receita de omelete de dragão
+ent-RecipeDriedShrooms = receita de cogumelos secos
+ent-RecipeFoodBakedChevreChaudCotton = receita de chèvre chaud de algodão
+ent-RecipeFoodRiceDough = receita de massa de arroz
+ent-RecipeGlazedHam = receita de presunto glaceado com mel
+ent-RecipeGreekSalad = receita de salada grega
+ent-RecipeHoneyBun = receita de pão de mel
+ent-RecipeHoneyChallah = receita de honey challah
+ent-RecipeHotdog = receita de cachorro-quente
+ent-RecipeMisoNoodles = macarrão miso
+ent-RecipeMochiBungo = mochi de bungo
+ent-RecipeMochiCherry = mochi de cereja
+ent-RecipeMochiChocolate = mochi de chocolate
+ent-RecipeMochiFiber = mochi de fibra
+ent-RecipeMochiMoth = mochi rosado
+ent-RecipeMochiTea = mochi de chá
+ent-RecipeMochiUbe = mochi ube
+ent-RecipePearCheeseTart = receita de tarte de pêra e queijo
+ent-RecipePearMuffin = receita de muffin de pêra
+ent-RecipePearsBelleHelene = receita de pêras belle helene
+ent-RecipePickle = receita de pícles
+ent-RecipePoachedPears = receita de pêras pochê
+ent-RecipeRaisins = receita de passas
+ent-RecipeRiceNoodleSheet = folha de macarrão de arroz crua
+ent-RecipeRosyMothRoachburger = receita de mothroachburger rosado
+ent-RecipeSausageCooked = receita de linguiça cozida
+ent-RecipeSausageRaw = receita de linguiça crua
+ent-RecipeSausageRawStomachHuman = receita de linguiça de estômago crua
+ent-RecipeSausageRawStomachRat = receita de linguiça de estômago crua
+ent-RecipeShioNoodles = macarrão shio
+ent-RecipeShoyuNoodles = macarrão shoyu
+ent-RecipeSpicyNoodles = macarrão apimentado
+ent-RecipeTonkatsuNoodles = macarrão tonkatsu
+ent-RecipeFoodMothPizzaCotton = receita de pizza de algodão e queijo
+ent-RecipeMothCottonSoup = receita de sopa de algodão
+ent-RecipeMothMoffin = receita de moffin
+ent-RecipeMothMothmallow = receita de mothmallow
+
+
+# movido de _NF/_generated/prototypes/palettes.ftl (merge 01122026)
+ent-Cyberpunk = cyberpunk completo
+ent-CyberpunkDark = cyberpunk escuro
+ent-LiquidsBiological = líquidos biológicos
+
+
+# movido de _NF/_generated/prototypes/sourcePorts.ftl (merge 01122026)
+ent-device-button-1 = Botão 1
+    .desc = Botão 1
+ent-device-button-2 = Botão 2
+    .desc = Botão 2
+ent-device-button-3 = Botão 3
+    .desc = Botão 3
+ent-device-button-4 = Botão 4
+    .desc = Botão 4
+ent-device-button-5 = Botão 5
+    .desc = Botão 5
+ent-device-button-6 = Botão 6
+    .desc = Botão 6
+ent-device-button-7 = Botão 7
+    .desc = Botão 7
+ent-device-button-8 = Botão 8
+    .desc = Botão 8
+
+
+# movido de _NF/_generated/prototypes/stacks.ftl (merge 01122026)
+ent-AdvancedCapacitor = capacitor avançado
+ent-AdvancedManipulator = manipulador avançado
+ent-AdvancedMatterBin = caixa de matéria avançada
+ent-BluespaceCapacitor = capacitor bluespace
+ent-BluespaceManipulator = manipulador bluespace
+ent-BluespaceMatterBin = caixa de matéria bluespace
+ent-SuperManipulator = super manipulador
+ent-SuperMatterBin = super caixa de matéria
+
+# traduzidos do merge 01122026 (restaurados de _generated)
+
+ent-CreditCounterfeit = crédito falso
+
+ent-TreasureCoinAdamantine = moeda
+
+ent-TreasureCoinDiamond = moeda
+
+ent-TreasureCoinGold = moeda
+
+ent-TreasureCoinSilver = moeda

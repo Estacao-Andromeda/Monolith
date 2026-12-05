@@ -43,3 +43,17 @@ mothroach-examined-2 = Por que encara?
 mothroach-examined-3 = Baraposa vê você...
 mothroach-examined-4 = Você gostou de Baraposa?
 mothroach-examined-5 = Baraposa foi observada!
+
+mothroach-ghost-examined-1 = Baraposa vê gente morta... às vezes.
+mothroach-ghost-examined-2 = Amigo fantasma! Olá!
+mothroach-ghost-examined-3 = Baraposa tá sendo assombrada! Que empolgante!
+mothroach-ghost-examined-4 = Baraposa não pode ser possuída! Fofa demais!
+mothroach-ghost-examined-5 = Bu! Baraposa assustou você primeiro!
+mothroach-ghost-examined-6 = Baraposa tem seis patas. Quantas os fantasmas têm?
+mothroach-ghost-examined-7 = Baraposa oferece um abraço, mas você é incorpóreo.
+
+mothroach-dash-1 = Wheeee! Que rápido!
+mothroach-dash-2 = Squeak! Disparada de emergência!
+mothroach-dash-3 = Baraposa é um foguete fofinho!
+mothroach-dash-4 = Chitters?! não paro, não vou parar!
+mothroach-dash-5 = Baraposa vem aí pra dar abraços!

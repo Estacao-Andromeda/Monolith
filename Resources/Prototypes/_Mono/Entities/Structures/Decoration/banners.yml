@@ -36,3 +36,16 @@
   - type: Construction
     graph: MonoBannersGraph
     node: BannerDINode
+
+- type: entity
+  id: BannerCaelestinus
+  parent: BannerBase
+  name: ent-BannerCaelestinus
+  description: ent-BannerCaelestinus.desc
+  components:
+  - type: Sprite
+    sprite: _Mono/Structures/Decoration/banner.rsi
+    state: caelestinus-banner
+  - type: Construction
+    graph: MonoBannersGraph
+    node: BannerTSFNode

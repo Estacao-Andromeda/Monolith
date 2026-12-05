@@ -41,3 +41,9 @@ mouse-examined-2 = Rato também te vê...
 mouse-examined-3 = Oi!
 mouse-examined-4 = Rolou alguma coisa?
 mouse-examined-5 = Rato é só um rato...
+
+mouse-ghost-examined-1 = Rato sente que alguém tá olhando...
+mouse-ghost-examined-2 = Rato vê você... mais ou menos.
+mouse-ghost-examined-3 = Rato não consegue ver você, mas pode te julgar.
+mouse-ghost-examined-4 = Rato não tem medo de assombração! Rato só tá... tremendo.
+mouse-ghost-examined-5 = Rato sabe o que você fez. Rato não vai contar.

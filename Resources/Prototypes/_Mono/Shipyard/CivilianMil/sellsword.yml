@@ -5,7 +5,6 @@
   description: vessel-Sellsword-desc # Andromeda: Localizar nome e descrição de nave
   price: 71650 #appraised at 65029
   category: Small
-  access: Mercenary
   shuttlePath: /SharedMaps/_Mono/Shuttles/CivilianMil/sellsword.yml
   guidebookPage: Null
   class:

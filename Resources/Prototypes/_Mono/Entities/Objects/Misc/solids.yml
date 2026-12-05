@@ -50,7 +50,7 @@
       BlackMarket: 0.1 # Andromeda: mas PDV tava ganhando muito disso. 0.25 -> 0.1
   - type: ExtendDescription
     descriptionList:
-    - description: Vender isso financiará a PDV. # Andromeda: cade a localização :wilted:
+    - description: Vender isso financiará a PDV e notificar a TSFMC. # Andromeda: cade a localização :wilted:
       color: "#4f94ad"
       requireDetailRange: true
   - type: SoldAlert
