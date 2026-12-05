@@ -333,7 +333,7 @@ vessel-Hermes-desc = O segmento de correspondência da nave de serviço combinad
 vessel-Bucket-name = Bucket
 vessel-Bucket-desc = A ala de zeladoria da nave de serviço combinada.
 
-vessel-Flyssa-name = TSF-SKR Flyssa-K
+vessel-Flyssa-name = TSF-SKR-H Flyssa-K
 vessel-Flyssa-desc = Emprestada do TSFN para vocês, fuzileiros. Uma frota de uma nave só, nesta escala de combate.
 
 vessel-Ocelot-name = TSF-SKR Ocelot
@@ -345,8 +345,8 @@ vessel-Syringe-desc = Uma pequena nave com o proposito de escolta e render ajuda
 vessel-Tumour-name = TSF-SKR Tumour
 vessel-Tumour-desc = Uma batata feia de transportadora. Pouco armamento para se defender, mas carrega tornos para apoiar seus caças e outras naves.
 
-vessel-TSFNPolaris-name = TSFN-SKR Polaris
-vessel-TSFNPolaris-desc = Oficialmente designada como uma Fragata Tipo-56D no TSFN. Armada com um único mass driver CHARON, 6 canhões automáticos AK820 de 120mm, e 2 Phalanxes para PD. Grande quantidade de sistemas elétricos redundantes para garantir prontidão constante de combate, mas defesas traseiras pobres.
+vessel-TSFNPolaris-name = TSFN Polaris-class
+vessel-TSFNPolaris-desc = Designação naval Type-56K. Uma corveta pesada de combate próximo com 4 armas de PD, 2 baterias principais e 4 autocanhões pesados. Boa em sobreviver a mísseis, boa em destruir naves, ruim em se mover normalmente. Vem com uma pequena capacidade de vigilância na forma de um radar poderoso e equipamento para câmeras sem fio portáteis.
 
 vessel-Aldebaran-name = TSF-PIN Aldebaran
 vessel-Aldebaran-desc = Uma corveta de golpe frontal equipada com dois canhões CYREXA de 220mm para engajamentos de longo alcance e 'desarmamento' leve de alvo, torpedos para alvos mais pesados e um sistema de artilharia leve de 90mm para aquelas pequenas crafts irritantes.
@@ -411,7 +411,7 @@ vessel-Vulture-desc = Uma nave pesada de recuperação de materiais fabricada pe
 vessel-KortikR-name = PDV-NCI Kortik-R
 vessel-KortikR-desc = Uma versão convertida a partir de compras de cascos de nave velhas. Equipada com armamento de curto alcance pesado, 2 howitzers para bombardeamento, e vários suportes extras, mas em falta de PD, poder de GCS, e incapaz de usar escudos.
 
-vessel-Eris-name = PDV Eris
+vessel-Eris-name = PDV-H Eris
 vessel-Eris-desc = Uma pequena nave desgastada projetada para aquisição de materiais e transporte de carga pelo setor.
 
 vessel-Saintie-name = PDW Saintie
@@ -563,3 +563,105 @@ vessel-Sandbox-desc = Uma plataforma modular com equipamento básico capaz de se
 
 vessel-Bluefin-name = UGR Bluefin
 vessel-Bluefin-desc = Como a sua irmã, a Mudskipper, a Bluefin é uma Caracara ilegalmente modificada para uso de combate. Possúi um gerador de escudo, e o encaixe de laser de mineração agora contém um autocanhão AK820. Além disso, também foram instalados mísseis EMP TOVEK.
+
+vessel-Xinhua-name = MSH Xinhua
+vessel-Xinhua-desc = Uma corveta leve que não conseguiu atrair a atenção de nenhum fornecedor de defesa. Bem armada, com os hardpoints e poder de fogo para complementá-la ainda mais, mas muito carente em espaço interno livre.
+
+vessel-Kresta-name = PDV Kresta
+vessel-Kresta-desc = As Krestas possuem cascos finos, mas são fortemente equipadas para o seu tamanho, com 2 autocanhões FANG de 57x460mm apoiados por 2 autocanhões AK570 de 40x360mm.
+
+vessel-Kynda-name = PDV Kynda
+vessel-Kynda-desc = As Kyndas são equipadas com 2 racks de torpedos pesados e 4 racks AK570, mas não possuem nenhuma forma de recarregar torpedos por dentro, exigindo uma EVA para isso e limitando o possível tempo em alvo.
+
+vessel-Bazalt-name = PDV Bazalt
+vessel-Bazalt-desc = Nave de ataque leve equipada com uma metralhadora rotativa de 25x170mm e um lançador de mísseis TOVEK. Não é nada durável, e não possui comodidades básicas como um drive FTL.
+
+vessel-Ontos-name = PDV Ontos
+vessel-Ontos-desc = Carrega um grande obuseiro para suporte de fogo e funções antinavio pesadas, com 2 scattercannons para escolta, mas sofre contra qualquer coisa que se mova mais rápido que uma lesma.
+
+vessel-Osa-name = PDV-NCI Osa-II
+vessel-Osa-desc = As corvetas da classe Osa II são baratas naves de artilharia de foguetes, carregando pods de foguetes Vanquisher pesados antinavio e múltiplos autocanhões de 57x460mm, mas não possuem PD ou mísseis guiados. Cuidado para não derrubar os seus próprios foguetes se carregar flak.
+
+vessel-Gadfly-name = PDV Gadfly
+vessel-Gadfly-desc = Uma nave leve de suporte de curto alcance armada com 2 autocanhões AK570 de 40x360mm e 2 TARNYXs de 90x630mm.
+
+vessel-Zhuangzi-name = MSH Zhuangzi
+vessel-Zhuangzi-desc = Um cargueiro barato de longo alcance de tamanho médio com uma grande e única baía de carga. Bem modular, graças a um NFR capaz de fornecer energia para quaisquer modificações e uma grande quantidade de hardpoints vazios (para uma nave de carga).
+
+vessel-Guppy-name = SHM Guppy
+vessel-Guppy-desc = Uma pequena nave de mineração direto do braço externo de Perseu. Confiável, robusta, mas rudimentar, a Guppy é uma nave principal para um contratante novato.
+
+vessel-Shuilian-name = MSH Shuilian
+vessel-Shuilian-desc = Uma grande nave focada em botânica. Vem com 4 "biodomos" separados com clima controlado, cada um com a sua própria atmosfera, além de equipamento para filtrar múltiplos gases específicos para dentro de uma gaslock para exportação.
+
+vessel-Banshee-name = TSF-SKR Banshee
+vessel-Banshee-desc = Uma brawler de curta distância capaz de eviscerar qualquer coisa que ouse entrar em seu alcance, com um grande propulsor de impulso central e 4 canhões de plasma. Porém muito carente em armamento de longo alcance.
+
+vessel-Cinquedea-name = TSF-ELF Cinquedea
+vessel-Cinquedea-desc = Uma corveta multipropósito moderadamente armada e fortemente blindada. Armada com 6 canhões de laser Prometheus e 2 L-1 Phalanxes para defesa de ponto. Rápida e ágil, perfeita para perseguir e finalizar naves inimigas danificadas.
+
+vessel-Luda-name = TSFN Luda
+vessel-Luda-desc = Os destroeiros da classe Luda Type-96 são vasos estratégicos pesados de retaguarda. Carregam múltiplos lançadores SS-N-40 capazes de disparar mísseis de cruzeiro de longo alcance com capacidade nuclear, mas não possuem outros armamentos antinavio comparadas a outras capitais. Se a guerra algum dia for total, essas são as naves que a terminarão em uma semana.
+
+vessel-Paladin-name = TSF Paladin
+vessel-Paladin-desc = Uma escolta defensiva relativamente barata e onipresente. Carrega pouco armamento ofensivo, mas vem repleta de defesa de ponto. Mantenha ao menos uma dessas naves com os seus cruzadores principais.
+
+vessel-Xiphos-name = TSF-ELF Xiphos
+vessel-Xiphos-desc = Uma nave de patrulha de resposta rápida com capacidades EMP. Equipada com uma cela de detenção para transportar prisioneiros.
+
+vessel-Seax-name = TSF-ELF Seax
+vessel-Seax-desc = Nave médica de perfil baixo e movimento rápido. Equipada com TOVEKs duplos para dissuasão.
+
+vessel-QJ271-name = TSF-GS QJ-271 Heavy Fighter
+vessel-QJ271-desc = A sucessora do QJ-270 desativado. Mais blindada e dimensionada para servir como uma espécie de interceptador, ao invés de um parasita de porta-aviões. Vem com duas metralhadoras rotativas, um canhão de laser Prometheus e um carregador de munição.
+
+vessel-Shirokami-name = SKR-MMC Shirokami
+vessel-Shirokami-desc = Nave médica compacta com casco de plastitânio equipada com química, criogenia e opções básicas de tratamento para busca e salvamento. Mal armada para autodefesa, com apenas 2 autocanhões de 40x360mm.
+
+vessel-Skalpel-name = SKR Skalpel
+vessel-Skalpel-desc = Uma nave médica de entrada bem volumosa e levemente equipada. Vem com química e uma baía médica para busca e resgate, e uma configuração de criogenia bem básica.
+
+vessel-Pelican-name = SKR Pelican
+vessel-Pelican-desc = Um tijolo expedicionário de longo alcance com uma ampla variedade de capacidades, como salvamento, mineração, carga, ciência, química e funções médicas. Porém possui armamentos defensivos muito pobres comparados a outras naves de seu tamanho e custo.
+
+vessel-Meteor-name = SKR Meteor
+vessel-Meteor-desc = Nave híbrida de ciência e salvagem levemente blindada com uma grande baía de carga despressurizada. Mal armada e blindada.
+
+vessel-Lancehead-name = VG Lancehead
+vessel-Lancehead-desc = Uma plataforma de artilharia pesada terceirizada para a GS. Vem equipada com um railgun da classe "Charon".
+
+vessel-Leviathan-name = VG Leviathan
+vessel-Leviathan-desc = A brawler de tamanho capital do grupo Viper, com blindagem espessa. Feita pela GS a partir de um antigo cargueiro.
+
+vessel-Keelback-name = VG Keelback
+vessel-Keelback-desc = Uma corveta de tamanho médio projetada para corso. Equipada com 3 lançadores de mísseis "Paladin" e 2 TOVEKs.
+
+vessel-Hornet-name = CASC Hornet
+vessel-Hornet-desc = Corveta de patrulha de curto alcance com capacidades limitadas. Equipada tanto com TARNYXs não-letais quanto racks de mísseis letais, além de canhões de plasma.
+
+vessel-Petra-name = CASC Petra
+vessel-Petra-desc = As corvetas da classe Petra são corvetas volumosas de defesa de área e carregam armamentos pesados de bateria principal, mas possuem manobra pobre e nenhuma defesa contra mísseis exceto por um escudo. Uso de longo alcance sem escolta não é recomendado; elas são construídas puramente para enfrentar naves maiores até que o suporte chegue.
+
+vessel-Lightning-name = CASC Lightning
+vessel-Lightning-desc = Uma nave de suporte veloz, de movimentação e ataque rápidos. Armada com 4 TOVEKs e 2 metralhadoras rotativas. Na verdade mais um caça pesado do que uma nave propriamente dita.
+
+vessel-Akasono-name = MMC Akasono
+vessel-Akasono-desc = Uma nave básica de coleta de gás (não de processamento!). Equipada com um pulser para descascar asteroides, um braço de exportação e importação de gás, e o equipamento para montar uma plataforma de perfuração. O tanque interno de gás tem um volume de 67,5 kL (sem contar a tubulação), e está equipado com resfriadores para condensação e um acoplador de cilindro.
+
+vessel-Senkusha-name = MMC-CSC Senku-sha
+vessel-Senkusha-desc = Mais pesada que a Yukikaze, mas ainda mal é uma corveta. As corvetas Senku-sha são especializadas em volume de fogo, com 4x autocanhões L85 e 4x autopulsers T54c, mas só carregam canhões de plasma lentos para os propósitos antinavio principais.
+
+vessel-Sturnus-name = KSP Sturnus
+vessel-Sturnus-desc = Um Porta-aviões de Escolta forjado a partir dos ossos de um velho casco de salvagem, a Sturnus não possui instalações para fabricar e lançar os seus próprios caças. Ao invés disso, capitães em potencial contratam esquadrões locais e os rebocam até serem necessários. Para suportar implantações longas, a Sturnus possui PD leve e maquinário destinado à manutenção dos sempre populares caças excedentes da série QJ.
+
+vessel-QJ490classic-name = GS QJ-490 Classic
+vessel-QJ490classic-desc = Vem com 4 autopulsers Type-54 e uma baía de bombas. Bastante rápida para acelerar, mas carente em contramedidas de mísseis. Depois da desativação da frota da TSFMC, a GS comprou e... Espera, essa não é simplesmente a variante Solariana?
+
+vessel-Fluyt-name = KSP Fluyt
+vessel-Fluyt-desc = Uma cargueira confiavelmente sem inspiração. A Fluyt incorpora o lema 'Qualquer coisa, em qualquer lugar', graças a uma colossal baía de carga com 90 espaços livres. Negócios se tratam de sacrifícios, e a Fluyt escolheu sacrificar quase todo o armamento.
+
+vessel-Sovremenny-name = HSS Sovremenny
+vessel-Sovremenny-desc = As Sovremennys carregam 8 canhões triplos de 130mm e nada mais de fábrica, mas possuem o GCS e hardpoints para atualizações que adicionam PD e AShMs. Sofrem de manobrabilidade pobre e do seu alto custo.
+
+vessel-Hangzhou-name = TSFN Hangzhou-class
+vessel-Hangzhou-desc = Designação naval Type-55C. Uma fragata mais pesada e menos focada em utilidade. Equipada com múltiplos pods de mísseis para trabalho antimunição e contra pequenas naves, além de 4 canhões CYREXA para os grandes alvos, mas carente em PD barato.

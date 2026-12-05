@@ -45,7 +45,7 @@
 - type: pointOfInterest
   id: MiningHyperwar
   parent: [BasePOI, BaseRepairablePOI]
-  name: 'Derelict Drillsite'
+  name: poi-MiningHyperwar-name
   minimumDistance: 0
   maximumDistance: 0
   spawnGamePreset: [ MonoRogueTSFHyperwar ]

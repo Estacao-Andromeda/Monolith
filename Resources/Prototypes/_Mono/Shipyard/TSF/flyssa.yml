@@ -1,8 +1,8 @@
 - type: vessel
   id: Flyssa
   parent: BaseVesselIFFDisabled
-  name: TSF-SKR-H Flyssa-K
-  description: Lended over from the TSFN for you marines. A one-ship fleet on this scale of combat.
+  name: vessel-Flyssa-name
+  description: vessel-Flyssa-desc
   limit: 1 # Can't get voucher anyways, keeping 1 for possible events.
   hyperwarLimit: 2
   hyperwarTimelock: 3600

@@ -2,8 +2,8 @@
 - type: vessel
   id: Hangzhou
   parent: BaseVesselIFFDisabled
-  name: TSFN Hangzhou-class
-  description: Naval designation Type-55C. A heavier, less utility-focused frigate. Equipped with multiple missile pods for anti-munition work and small craft, plus 4 CYREXA cannons for the big targets, but lacks in cheap PD.
+  name: vessel-Hangzhou-name
+  description: vessel-Hangzhou-desc
   limit: 3
   hyperwarLimit: 5
   hyperwarTimelock: 3600

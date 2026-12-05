@@ -4,8 +4,8 @@
 - type: vessel
   id: Eris
   parent: BaseVesselIFFDisabled
-  name: PDV-H Eris
-  description: A small, run down vessel designed for material aquisition and cargo hauling around the sector.
+  name: vessel-Eris-name
+  description: vessel-Eris-desc
   price: 135600
   limit: 0
   hyperwarLimit: -1

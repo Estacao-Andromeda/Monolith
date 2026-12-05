@@ -7553,6 +7553,9 @@ ent-BannerBase = base banner
 ent-BannerBlue = banner azul
     .desc = Um banner exibindo a cor azul. Dabudidabudai.
 
+ent-BannerCaelestinus = banner Caelestinus
+    .desc = Um banner verde retratando uma tocha erguida no alto por um indivíduo desconhecido. Há dois fuzis de batalha indistinguíveis espelhados e adjacentes em cada lado da imagem anterior. Este é o logo dos Caelestinus, representando a força de manter a liberdade recém-conquistada no alto.
+
 ent-BannerCargo = banner de carga
     .desc = Um banner exibindo as cores do departamento de carga.
 

@@ -2,8 +2,8 @@
 - type: vessel
   id: TSFNPolaris
   parent: BaseVesselIFFDisabled
-  name: vessel-Polaris-name # Andromeda: Localizar nome e descrição de nave
-  description: vessel-Polaris-desc # Andromeda: Localizar nome e descrição de nave
+  name: vessel-TSFNPolaris-name
+  description: vessel-TSFNPolaris-desc
   limit: 2
   hyperwarLimit: 3
   hyperwarTimelock: 3600
