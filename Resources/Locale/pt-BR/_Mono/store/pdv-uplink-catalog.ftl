@@ -290,8 +290,8 @@ uplink-pirate-cv53-tacsuit-desc = Um tacsuit equipado com um gerador de escudo e
 uplink-pirate-cv82-tacsuit-name = Tacsuit de Combate CV-82
 uplink-pirate-cv82-tacsuit-desc = Um tacsuit ágil equipado com previsão de movimento embutida, permitindo acelerar o movimento do seu usuário.
 
-uplink-pirate-juggernaut-hardsuit-name = Traje Rígido Juggernaut
-uplink-pirate-juggernaut-hardsuit-desc = Um traje rígido cujo projeto se origina do próprio Sultão, capaz de aguentar ataques como se fossem nada. A armadura é extremamente pesada.
+uplink-pirate-juggernaut-hardsuit-name = Traje Rígido Juggernaut CV-08
+uplink-pirate-juggernaut-hardsuit-desc = Um traje rígido excepcionalmente blindado, reforçado com material anômalo do setor Colossus. É extremamente pesado e reduz a sua velocidade a um rastejar.
 
 uplink-pirate-stealth-hardsuit-name = Traje Rígido Furtivo
 uplink-pirate-stealth-hardsuit-desc = Um traje rígido cujo projeto se origina do próprio Sultão, trocando placas de blindagem por placas capazes de camuflar automaticamente no ambiente ao redor.

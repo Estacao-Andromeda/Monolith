@@ -782,6 +782,9 @@ ent-ClothingHeadHelmetHardsuitPDVMedic = capacete de tacsuit de combate PDV CV-8
 ent-ClothingHeadHelmetHardsuitVizier = capacete de tacsuit de combate PDV CV-67
     .desc = Um tacsuit adornado projetado com uma composição imperfeita de nanolaminado. Alta manobrabilidade, armadura robusta.
 
+ent-ClothingHeadHelmetHardsuitJuggernautPDV = capacete juggernaut PDV
+    .desc = Uma cúpula blindada protegendo a sua cabeça. Câmeras compensam a sua péssima manobrabilidade, mas elas carecem até de comodidades básicas em favor de placas mais grossas.
+
 # From: _Mono/Entities/Clothing/Head/Hardsuits/scaf_pirate.yml
 
 ent-ClothingHeadHelmetHardsuitPirateScaf = capacete rígido SCAF do PDV
@@ -1305,6 +1308,9 @@ ent-ClothingOuterHardsuitAshenElite = tacsuit de combate PDV CV-53
 ent-ClothingOuterHardsuitPDVMedic = tacsuit de combate PDV CV-82
     .desc = Um traje rígido de combate de médico de campo projetado pela Dinastia Phaethon. A armadura apresenta várias placas reforçadas em áreas vitais.
 
+ent-ClothingOuterHardsuitJuggernautPDV = traje rígido juggernaut CV-08
+    .desc = Um traje rígido blindado pesado excessivamente revestido com duráveis materiais anômalos, feito pela Dinastia Phaeton. Um exoesqueleto robusto impede que o seu peso esmague o usuário.
+
 ent-ClothingOuterHardsuitPirateScaf = traje rígido SCAF do PDV
     .desc = Um traje rígido SCAF antiga pintado em um esquema de cores marrom tan do PDV. A armadura parece degradada, mas mais leve.
 
@@ -1534,7 +1540,9 @@ ent-SpawnRedactedBorgPlaytime = gerador de cuidador ADS bloqueado por tempo de j
 
 # From: _Mono/Entities/Markers/Spawners/jobs.yml
 
-ent-SpawnPointMdMedic = Socorrista de Emergência
+ent-SpawnPointCaelestinusSteward = Mordomo da CST
+
+ent-SpawnPointMdMedic = Socorrista de Emergência da CST
 
 ent-SpawnPointPDVBorg = cibernético PDV
 

@@ -3,3 +3,4 @@
 
 poi-Mining-name = Derelict Drillsite
 poi-MiningHyperwar-name = Derelict Drillsite
+poi-SuryaDevelopmentHub-name = Surya Development Hub

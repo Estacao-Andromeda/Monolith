@@ -27899,11 +27899,11 @@ ent-EncryptionKeyRobo = chave de criptografia robotech
 ent-EncryptionKeyScience = chave de criptografia de ciência
     .desc = Uma chave de criptografia usada por cientistas. Talvez seja à prova de plasma?
 
-ent-EncryptionKeySecurity = chave de criptografia de segurança colonial
-    .desc = Uma chave de criptografia usada pela Segurança Colonial.
+ent-EncryptionKeySecurity = chave de criptografia de comando colonial
+    .desc = Uma chave de criptografia usada pelo comando do Caelestinus.
 
-ent-EncryptionKeyService = chave de criptografia de pessoal colonial
-    .desc = Uma chave de criptografia usada pelo pessoal de serviço, encarregado de manter a estação cheia, feliz e limpa.
+ent-EncryptionKeyService = chave de criptografia colonial
+    .desc = Uma chave de criptografia usada pelo Caelestinus.
 
 ent-EncryptionKeyStationMaster = chave de criptografia mestra da estação
     .desc = Uma chave de criptografia usada pelos chefes da estação.
