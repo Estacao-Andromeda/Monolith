@@ -82,6 +82,7 @@ public sealed class NavInterfaceState
         RadarLockStateDto? lockState = null) // Mono
 
     {
+        MaxRange = maxRange;
         Coordinates = coordinates;
         Angle = angle;
         Docks = docks;
