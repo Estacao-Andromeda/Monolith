@@ -31,6 +31,6 @@ implanter-label-inject = [color=green]{$implantName}[/color]
 implanter-label-draw = [color=red]{$implantName}[/color]
 implanter-contained-implant-text = [color=green]{$desc}[/color]
 scramble-implant-activated-popup = Sua aparência muda e se transforma!
-deathrattle-implant-dead-message = {$user}{$specie} morreu em {$grid}{$position}.
-deathrattle-implant-revive-message = {$user}{$specie} foi revivido, agora em estado crítico, em {$grid}{$position}.
-deathrattle-implant-critical-message = {$user}{$specie} sinais vitais críticos, assistência imediata necessária em {$grid}{$position}.
+deathrattle-implant-dead-message = {$user}{$species} morreu em {$grid}{$position}.
+deathrattle-implant-revive-message = {$user}{$species} foi revivido, agora em estado crítico, em {$grid}{$position}.
+deathrattle-implant-critical-message = {$user}{$species} sinais vitais críticos, assistência imediata necessária em {$grid}{$position}.
