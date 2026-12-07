@@ -8,7 +8,10 @@ job-supervisors-ussp-sergeant = os Sargentos
 
 # MARK: CAELESTINUS
 job-name-md-medic = Socorrista
-job-name-caelestinus-worker = Trabalhador da Caelestinus
+job-name-caelestinus-minuteman = Minuteman da CST
+job-name-caelestinus-steward = Mordomo da CST
+job-supervisors-caelestinus-judges = os Seguranças, o Supervisor e o Diretor de Cuidados
+job-supervisors-overseer-doc = o Supervisor e o Diretor de Cuidados
 
 # MARK: TSF
 job-name-tsf-engineer = Engenheiro TSFMC

@@ -1,9 +1,8 @@
 <Document>
     # Caelestinus
 
-    Anteriormente uma colônia de [color=cyan]contratados da TSF[/color] enviados para auxiliar a [color=cyan]Federação Trans-Solariana[/color] na introdução de seus civis no Setor Colossus, o [color=#279659]Caelestinus[/color] (também conhecido por alguns como "ColSec" ou Segurança Colonial) entrou em greve após testemunhar o comportamento, no melhor dos casos apático, exibido por alguns membros da [color=cyan]TSFMC[/color] em meio à sua sangrenta guerra contra a na época ousada e bem armada [color=tan]Vanguarda da Dinastia Phaethon[/color]. Com as únicas forças que podiam obter dentro de Colossus com as mãos ocupadas, a [color=cyan]TSF[/color] relutantemente aceitou suas demandas para se tornar um grupo independente.
+    Anteriormente uma colônia de [color=cyan]contratados da TSF[/color] enviados para auxiliar a [color=cyan]Federação Trans-Solariana[/color] na introdução de seus civis no Setor Colossus, o [color=#279659]Caelestinus[/color] (também conhecido como CST) entrou em greve após testemunhar o comportamento, no melhor dos casos apático, exibido por alguns membros da [color=cyan]TSFMC[/color] em meio à sua sangrenta guerra contra a na época ousada e bem armada [color=tan]Vanguarda da Dinastia Phaethon[/color]. Com as únicas forças que podiam obter dentro de Colossus com as mãos ocupadas, a [color=cyan]TSF[/color] relutantemente aceitou suas demandas para se tornar um grupo independente.
 
-    O [color=#279659]Caelestinus[/color] atualmente consiste em dois grupos: a Segurança Caelestinus, composta por [color=#ff4242]Juízes[/color] e liderada pelo [color=navy]Supervisor[/color], e o Despacho Médico, composto por [color=#57b8f0]Socorristas de Emergência[/color] e liderado pelo [color=cornflowerblue]Diretor de Cuidados[/color].
     Como grupo, o [color=#279659]Caelestinus[/color] tem três objetivos primários nos quais se recusa a fazer concessões:
 
     > [bold][color=red]Proteger e ajudar a população civil do setor Colossus.[/color][/bold]
@@ -13,4 +12,19 @@
     > [bold][color=red]Manter sua independência da Federação Trans-Solariana.[/color][/bold]
 
     O [color=#279659]Caelestinus[/color] controla o centro populacional civil no centro do Setor Colossus conhecido como [color=#279659]Caelestinus Central[/color], trabalhando para mantê-lo a salvo de qualquer beligerante que possa desejar colocar seus habitantes em perigo, seja qual for o motivo.
+
+    ## Cadeia de Comando
+    Como qualquer grupo com ao menos uma aparência de organização, o Caelestinus tem uma cadeia de comando. Porém, ao contrário da [color=cyan]TSFMC[/color] ou da [color=tan]PDV[/color], ela é bem menos rígida.
+
+    1. O [color=gold]Supervisor[/color] é o líder do Caelestinus como um todo e é responsável por, como o nome sugere, supervisionar todas as suas operações, incluindo sua luta para proteger os independentes e manter a independência deles.
+
+    2. O [color=cornflowerblue]Diretor de Cuidados[/color] é a pessoa sobre cujos ombros recai o trabalho de liderar os esforços médicos do CST. O Supervisor delega ao Diretor de Cuidados a maioria das decisões relacionadas ao cuidado médico.
+
+    3. Os [color=red]Juízes[/color] são membros de alto escalão do Caelestinus selecionados para servir como comandantes de campo dos Minutemen e dos Socorristas de Emergência. Funções como treinamento, bem como liderança tática, recaem sobre eles.
+
+    4. (I) Os [color=olive]Minutemen[/color] são os trabalhadores do Caelestinus que se comprometeram a se manter prontos para defender o Caelestinus ou a população civil de Colossus, caso qualquer um dos dois caia sob ameaça. Embora sejam frequentemente simpáticos, relaxados e dispostos a socializar, os Minutemen precisam estar prontos para se armar e defender sua causa a qualquer momento.
+
+    4. (II) Os [color=cornflowerblue]Socorristas de Emergência[/color] são os trabalhadores do Caelestinus que se comprometeram a se dedicar a fornecer cuidado médico aos independentes de Colossus que se encontrarem em perigo. Espera-se que eles respondam aos estertores de morte médicos e sigam as ordens dadas pelo Diretor de Cuidados.
+
+    4. (III) Os [color=lime]Mordomos[/color] são os membros do Caelestinus que se dizem pacifistas ou que de outra forma se opõem a se envolver em combate. Frequentemente encontram-se gerenciando as comodidades do Central, como o bar e a cozinha. Apesar de sua oposição a se envolver ativamente em combate, eles ainda carregam uma arma de fogo para autodefesa.
 </Document>

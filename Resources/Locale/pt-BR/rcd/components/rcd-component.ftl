@@ -38,6 +38,13 @@ rcd-component-latticetiles = Tiles de lattice
 rcd-component-platingtiles = Tiles de plating
 rcd-component-windows-and-grilles = Janelas e grades
 rcd-component-airlocks = Portas de cortina
+rcd-component-solidairlocks = Portas de cortina
+rcd-component-glassairlocks = Portas de cortina de vidro
+rcd-component-catwalks = Passarelas
+rcd-component-flooring = Passarelas
+rcd-component-darktile = Pisos Escuros
+rcd-component-steeltile = Pisos de Aço
+rcd-component-whitetile = Pisos Brancos
 rcd-component-electrical = Elétrica
 rcd-component-lighting = Iluminação
 rcd-component-piping = Tubulação
@@ -108,3 +115,9 @@ rcd-component-LatticeHalfTiltNEWUpper = Lattice inclinado NEW superior
 rcd-component-LatticeHalfTiltSENUpper = Lattice inclinado SEN superior
 rcd-component-LatticeHalfTiltSWEUpper = Lattice inclinado SWE superior
 rcd-component-LatticeHalfTiltNWSUpper = Lattice inclinado NWS superior
+
+# Tiles
+
+rcd-component-floor-white = Piso Branco
+rcd-component-floor-dark = Piso Escuro
+rcd-component-floor-maint = Piso de Manutenção

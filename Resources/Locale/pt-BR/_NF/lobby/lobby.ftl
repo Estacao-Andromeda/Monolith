@@ -6,13 +6,10 @@ frontier-lobby-station-subtext = Acordar do sono criogênico para se tornar capi
 frontier-lobby-crew-title = Tripulação
 frontier-lobby-crew-subtext = Comece sua rodada a bordo de uma nave entre uma tripulação que está procurando novos membros da tripulação para dar uma mãozinha, seja você um piloto novo ou experiente!
 
-frontier-lobby-frontier-subtext = Hub central para muitos pioneiros espaciais.
-frontier-lobby-frontier-description = Desperte do sono criogênico aqui para:
-       - Começar sua própria tripulação e se tornar capitão
-       - Encontrar uma tripulação para entrar
-       - Comprar naves
-       - Socializar com outros pioneiros
-       Alguns dos papéis nesta estação são apenas para whitelist e requerem uma aplicação no Discord para serem aceitos.
+frontier-lobby-frontier-subtext = Um porto "seguro" para o independente.
+frontier-lobby-frontier-description =
+       Uma habitação e abrigo civil administrado pelo Caelestinus, servindo também como o centro de suas operações.
+       O Caelestinus comprometeu-se a ajudar e proteger os elementos independentes do setor Colossus, embora isso também o torne um alvo popular de ataques.
 
 frontier-lobby-exped-subtext = Onde mercenários experientes se reúnem.
 frontier-lobby-exped-description = Este é o campo base para mercenários e similares. Aqui você pode:

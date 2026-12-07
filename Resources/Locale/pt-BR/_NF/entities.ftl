@@ -5145,7 +5145,7 @@ ent-Suture10Lingering = {ent-MedicatedSuture}
 # From: _NF/Entities/Objects/Specific/Medical/hypospray.yml
 
 ent-BlankMediPen = medipen vazia
-    .desc = Uma medipen vazia com potencial infinito. Não permite desvio das receitas da Nanotrasen.
+    .desc = Uma medipen vazia com potencial infinito. Não permite desvio das receitas da Harmony Medical Enterprises.
 
 ent-BruizAutoInjector = autoinjetor de bruizina
     .desc = Uma dose rápida de bruizina e ácido tranexâmico, destinado a aplicações de combate.

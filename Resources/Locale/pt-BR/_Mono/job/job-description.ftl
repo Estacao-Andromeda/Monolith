@@ -5,7 +5,8 @@ job-description-ussp-rifleman = Sirva à União longe de casa. Siga seus superio
 
 # MARK: CAELESTINUS
 job-description-md-medic = Realize os desejos do Diretor e providencie cuidado salva vidas para os habitantes do Colossus, independente do que entre no seu caminho.
-job-description-caelestinus-worker = Tome conta da Central Caelestinus, ajude tanto civís e os seus aliados, e faça o que o Supervisor ou o Diretor de Cuidado precisem feito.
+job-description-caelestinus-minuteman = Mantenha o Caelestinus Central como um porto seguro para os independentes. Neutralize quaisquer ameaças ao bem-estar dos independentes e esteja pronto para se armar a qualquer momento. Mantenha a sua independência a qualquer custo.
+job-description-caelestinus-steward = Administre a cozinha, o bar e outras comodidades do Caelestinus Central, e distraia os habitantes do tiroteio feroz acontecendo bem à porta ao lado.
 
 # MARK: TSF
 job-description-tsf-engineer = Mantenha a integridade da nave almirante, seja ridicularizado por não ser um soldado de verdade.

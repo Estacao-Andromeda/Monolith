@@ -15,6 +15,7 @@ poi-Mining-name = Área Abandonada de Escavação
 poi-MiningHyperwar-name = Área Abandonada de Escavação
 poi-Polaris-name = Centro de Biopesquisa Polaris
 poi-Sevastopol-name = Centro de Dados Sevastopol
+poi-SuryaDevelopmentHub-name = Centro de Desenvolvimento Surya
 poi-TSFMCHalcyon-name = Nave-Almirante TSFMC Halcyon
 poi-TSFMCHalcyonHyperwar-name = Nave-Almirante TSFMC Halcyon
 poi-TSFMCOutpost-name = Posto Reserva da TSFMC
