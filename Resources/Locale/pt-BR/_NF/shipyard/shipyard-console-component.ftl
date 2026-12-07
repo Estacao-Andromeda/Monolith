@@ -39,7 +39,7 @@ shipyard-console-menu-engine-label = Motor:{" "}
 
 shipyard-console-purchase-available = Comprar
 shipyard-console-armament-default = Não especificado
-shipyard-console-guidebook = Manual
+shipyard-console-guidebook = MNL
 shipyard-console-unassign-deed = Desatribuir
 shipyard-console-deed-unassigned = Escritura desatribuída do cartão de ID com sucesso.
 shipyard-console-confirm-unassign = Tem certeza?

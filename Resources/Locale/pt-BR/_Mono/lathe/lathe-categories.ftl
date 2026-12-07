@@ -48,3 +48,13 @@ lathe-category-guns-energy = Armas de Energia
 lathe-category-guns-explosive = Explosivos
 lathe-category-guns-antitank = Armas Antitanque
 lathe-category-attachments = Acessórios de Arma
+
+# Naval
+lathe-category-naval-sl = Naval Superleve
+lathe-category-naval-l = Naval Leve
+lathe-category-naval-m = Naval Média
+lathe-category-naval-h = Naval Pesada
+lathe-category-naval-sh = Naval Superpesada
+lathe-category-naval-ballistics = Balística Naval
+lathe-category-naval-energy = Energia Naval
+lathe-category-naval-missiles = Mísseis Navais

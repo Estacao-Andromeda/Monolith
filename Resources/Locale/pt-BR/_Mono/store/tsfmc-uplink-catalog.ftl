@@ -46,17 +46,8 @@ uplink-security-mr8b-desc = Uma metralhadora leve de propósito geral (GPMG) car
 uplink-security-8x65mm-magazine-name = Carregador 8x65mm SKR
 uplink-security-8x65mm-magazine-desc = Compatível com a QBU-243 e QJY-244. Contém 25 cartuchos.
 
-uplink-security-8x65mm-caixamag-name = Carregador de Caixa 8x65mm SKR
-uplink-security-8x65mm-caixamag-desc = Compatível apenas com a QJY-244. Contém 75 cartuchos.
-
-uplink-security-8x65mm-caixa-name = Caixa 8x65mm SKR
-uplink-security-8x65mm-caixa-desc = Usado para recarregar carregadores/caixas para a MQBU-243 e QJY-244. Contém 100 cartuchos.
-
 uplink-security-68x52mm-magazine-name = Carregador 6.8x52mm Sem Estojo
 uplink-security-68x52mm-magazine-desc = Compatível com a Lecter. Contém 30 cartuchos.
-
-uplink-security-68x52mm-caixa-name = Caixa 6.8x52mm Sem Estojo
-uplink-security-68x52mm-caixa-desc = Usado para recarregar carregadores para a Lecter. Contém 200 cartuchos.
 
 uplink-security-portable-recharger-name = Carregador Portátil
 uplink-security-portable-recharger-desc = Um carregador portátil experimental equipado com um microrreator integrado.
@@ -93,45 +84,11 @@ uplink-security-anubis-desc = A QLU-907 Anubis, um lançador de granadas de 35mm
 
 uplink-security-t0-voucher-name = Voucher de Nave TSFMC Tier 0
 uplink-security-t0-voucher-desc = Um voucher de uso único para qualquer nave pequena.
+uplink-security-t1-voucher-name = Voucher de Nave TSFMC Tier 1
+uplink-security-t1-voucher-desc = Um voucher de requisições TSF para qualquer nave média.
 
-uplink-security-t1-spica-voucher-name = Spica LPC TSFMC [T1]
-uplink-security-t1-spica-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma escolta classe Spica das reservas da nau-capitânia.
-
-uplink-security-t1-dagger-voucher-name = Dagger LPC TSFMC [T1]
-uplink-security-t1-dagger-voucher-desc = Um pequeno cartão que contém os dados para a aquisição de um destroyer de railgun classe Dagger das reservas da nau-capitânia.
-
-uplink-security-t1-tarantula-voucher-name = Tarantula LPC TSFMC [T1]
-uplink-security-t1-tarantula-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma escolta classe Tarantula das reservas da nau-capitânia.
-
-uplink-security-t1-sentinel-voucher-name = Sentinel LPC TSFMC [T1]
-uplink-security-t1-sentinel-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma escolta classe Sentinel das reservas da nau-capitânia.
-
-uplink-security-t1-mercury-voucher-name = Mercury LPC TSFMC [T1]
-uplink-security-t1-mercury-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma corveta classe Mercury das reservas da nau-capitânia.
-
-uplink-security-t1-aldebaran-voucher-name = Aldebaran LPC TSFMC [T1]
-uplink-security-t1-aldebaran-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma fragata classe Aldebaran das reservas da nau-capitânia.
-
-uplink-security-t2-andromeda-voucher-name = Andromeda LPC TSFMC [T2]
-uplink-security-t2-andromeda-voucher-desc = Um pequeno cartão que contém os dados para a aquisição de um cruzador classe Andromeda das reservas da nau-capitânia.
-
-uplink-security-t2-cinquedea-voucher-name = Cinquedea LPC TSFMC [T2]
-uplink-security-t2-cinquedea-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma corveta classe Cinquedea das reservas da nau-capitânia.
-
-uplink-security-t2-spekter-voucher-name = Spekter LPC TSFMC [T2]
-uplink-security-t2-spekter-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma corveta classe Spekter das reservas da nau-capitânia.
-
-uplink-security-t3-altair-voucher-name = Altair LPC TSFMC [T3]
-uplink-security-t3-altair-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma fragata classe Altair das reservas da nau-capitânia.
-
-uplink-security-t3-polaris-voucher-name = Polaris LPC TSFMC [T3]
-uplink-security-t3-polaris-voucher-desc = Um pequeno cartão que contém os dados para a aquisição duma fragata classe Polaris Tipo-56D das reservas da nau-capitânia.
-
-uplink-security-t3-fujian-voucher-name = Fujian LPC TSFMC [T3]
-uplink-security-t3-fujian-voucher-desc = Um pequeno cartão que contém os dados para a aquisição de um porta-aviões de escolta classe Fujian Tipo-53C das reservas da nau-capitânia.
-
-uplink-security-flyssa-voucher-name = Flyssa LPC TSFMC [T4]
-uplink-security-flyssa-voucher-desc = Um pequeno cartão que contém os dados para a aquisição de um destroyer classe Flyssa das reservas da nau-capitânia.
+uplink-security-t2-voucher-name = Voucher de Nave TSFMC Tier 2
+uplink-security-t2-voucher-desc = Um voucher de requisições TSF para qualquer nave média.
 
 uplink-security-sentry-mk290-name = Sistema de Sentinela Implantável MK-290
 uplink-security-sentry-mk290-desc = Uma sentinela portátil multipropósito, capaz de usar carregadores 5.56x45mm, 6.8x52mm e 7.62x39mm. Requer uma chave de fenda para desmontar uma vez colocada.

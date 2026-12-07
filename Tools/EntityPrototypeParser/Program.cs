@@ -786,6 +786,14 @@ class Program
         // Exception: compound words like "fire-extinguisher" are valid English
         // But patterns like "xxx-name-yyy" or "xxx-desc-yyy" are clearly localization keys
 
+        // Slug-shaped values (all-lowercase kebab tokens/digits, no spaces, at least
+        // one hyphen) are LocId references that resolve through the locale chain on
+        // their own and carry no localizable text — e.g. research-technology-night-vision,
+        // materials-raw-scrap. Single lowercase words ("human", "pancake") are real
+        // display names and must be kept.
+        if (System.Text.RegularExpressions.Regex.IsMatch(value, "^[a-z0-9]+(-[a-z0-9]+)+$"))
+            return true;
+
         // Check for explicit patterns
         if (value.Contains("-name-") || value.Contains("-desc-") || value.Contains("-description-"))
             return true;

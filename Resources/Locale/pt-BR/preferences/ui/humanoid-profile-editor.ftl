@@ -79,3 +79,4 @@ trait-category-speech = Sotaques
 trait-category-quirks = Peculiaridades
 # Mono
 trait-category-physical = Físico
+humanoid-profile-editor-custom-species-label = Nome da Espécie Personalizada:

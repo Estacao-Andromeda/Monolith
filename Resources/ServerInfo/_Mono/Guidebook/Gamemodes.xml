@@ -15,8 +15,6 @@
 
     [bold][color=red]Guerra total[/color][/bold] é declarada entre a TSFMC e a PDV apenas se tanto o [color=blue]Coronel TSFMC[/color] quanto o [color=tan]Grão-Vizir PDV[/color] ativarem seus declaradores de guerra.
 
-    A Insurreição está sempre disponível para votação e é o único modo de jogo sem peso de votação.
-
 
     ## Ameaça Biológica (TSF OU PDV, 3h)
 
@@ -32,8 +30,6 @@
 
     [bold][color=red]Guerra total[/color][/bold] nunca é declarada. O Letoferol não se prende a nenhum tipo de acordo.
 
-    A Ameaça Biológica requer pelo menos 30 jogadores. A Ameaça Biológica tem um peso de votação de [bold]50%[/bold], o que significa que são necessários 2 jogadores votando no modo para que 1 voto seja adicionado ao seu total.
-
 
     ## Apocalipse (TSF|PDV, 3h)
 
@@ -44,8 +40,6 @@
     As tensões sobem rapidamente conforme tanto a Federação Trans-Solariana quanto a Dinastia Phaethon se acusam mutuamente de iniciar um surto de Letoferol. Conforme as negociações desmoronam, a guerra total é declarada, deixando os civis para se virarem sozinhos com a morte em cada esquina.
 
     [bold][color=red]Guerra total[/color][/bold] é declarada entre a TSFMC e a PDV exatamente às 01:00:00.
-
-    O Apocalipse requer pelo menos 30 jogadores. O Apocalipse tem um peso de votação de [bold]25%[/bold], o que significa que são necessários 4 jogadores votando no modo para que 1 voto seja adicionado ao seu total.
 
     ## Hiper Guerra (SÓ TSF|PDV, 3h)
 
@@ -60,8 +54,6 @@
 
     [bold][color=red]Guerra total[/color][/bold] é declarada entre a TSFMC e a PDV exatamente às 02:00:00.
 
-    A Hiper Guerra requer pelo menos 30 jogadores. A Hiper Guerra tem um peso de votação de [bold]15%[/bold], o que significa que são necessários cerca de 7 jogadores votando no modo para que 1 voto seja adicionado ao seu total.
-
 
     ## Crocus (TSF|PDV, 1h)
 
@@ -73,6 +65,4 @@
     A Federação deve proteger suas balizas, seus recipientes de nanites e os PDAs de sua infantaria da Dinastia. Adicionalmente, receberam uma ordem para aproveitar a oportunidade e capturar quantos PDAs da Dinastia conseguirem para fins de pesquisa.
     Esse conflito deixa os trabalhadores de doca de Jianghui em serviço naquele dia correndo, se escondendo ou lutando por suas vidas no fogo cruzado.
     O vencedor do round é determinado pelo lado que obtiver o maior progresso total em ambos os seus objetivos.
-
-    Crocus requer pelo menos 30 jogadores. Crocus tem um peso de votação de [bold]25%[/bold], o que significa que são necessários 4 jogadores votando no modo para que 1 voto seja adicionado ao seu total.
 </Document>

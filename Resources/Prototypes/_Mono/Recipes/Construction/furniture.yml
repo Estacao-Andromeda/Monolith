@@ -50,6 +50,23 @@
   - !type:TileNotBlocked
 
 - type: construction
+  id: BannerCaelestinus
+  name: construction-BannerCaelestinus-name
+  description: construction-BannerCaelestinus-desc
+  graph: MonoBannersGraph
+  startNode: start
+  targetNode: BannerCaelestinusNode
+  category: construction-category-furniture
+  icon:
+    sprite: _Mono/Structures/Decoration/banner.rsi
+    state: caelestinus-banner
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
   id: TargetHuman
   name: construction-TargetHuman-name
   description: construction-TargetHuman-desc

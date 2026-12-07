@@ -1,7 +1,7 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
-# Total prototypes: 104
+# Generated: 2026-12-03 14:33:08
+# Total prototypes: 105
 # ====================================================================
 
 # From: _Mono/Loadouts/ColonialOutpost/security_guard.yml
@@ -9,6 +9,10 @@
 ent-MonoSecurityGuardAssaultBelt = assault belt
 
 ent-MonoSecurityGuardWebbing = security carrier (filled)
+
+# From: _Mono/Loadouts/Contractor/fun.yml
+
+ent-ContractorBoombox = boombox
 
 # From: _Mono/Loadouts/faction_vet_gun.yml
 
@@ -28,6 +32,8 @@ ent-ContractorSpecialGunEnforcer = enforcer gun case
 
 ent-ContractorSpecialGunMalandro = RS-2 Malandro gun case
 
+ent-ContractorSpecialGunMeLat = GS-008 MeLat gun case
+
 ent-ContractorSpecialGunMla34 = MlA-34 smartgun case
 
 ent-ContractorSpecialGunMla73 = MlA-73 gun case
@@ -43,10 +49,6 @@ ent-ContractorSpecialGunVector9mm = vector gun case (9mm)
 ent-ContractorSpecialGunVulcan = vulcan gun case
 
 ent-ContractorSpecialGunWspr = WSPR gun case
-
-# From: _Mono/Loadouts/gun.yml
-
-ent-SecurityGuardIrohLoadout = iroh gun case
 
 # From: _Mono/Loadouts/Mercenary/belt.yml
 

@@ -1889,3 +1889,11 @@ ent-StationRadioServer = servidor de rádio da estação
 
 ent-VinylPlayer = tocador de vinil
     .desc = Um toca-discos de vinil old school sobre um conjunto de gavetas.
+
+
+# movido de _Goobstation/_generated/prototypes/stacks.ftl (merge 01122026)
+ent-HexNut = porca hexagonal de aço
+
+# traduzidos do merge 01122026 (restaurados de _generated)
+
+ent-Screw = parafuso

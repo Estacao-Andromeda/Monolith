@@ -1,13 +1,10 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
+# Generated: 2026-12-03 14:33:08
 # Total prototypes: 9
 # ====================================================================
 
 # From: _Mono/companies.yml
-
-ent-CerberusSurplusProvisions = Cerberus Surplus Provisions
-    .desc = cerberus-surplus-provisions
 
 ent-Colonial = Caelestinus
 
@@ -24,4 +21,6 @@ ent-PDVCivilian = Phaethon Dynasty
 ent-TSF = TSFMC
 
 ent-TSFCivilian = Trans-Solarian Federation
+
+ent-Underground = Underground Black Market
 

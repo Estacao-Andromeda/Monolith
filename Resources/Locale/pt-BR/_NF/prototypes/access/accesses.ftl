@@ -1,15 +1,15 @@
-id-card-access-level-frontier = TSF
+id-card-access-level-frontier = Frontier (OBSOLETO)
 
-id-card-access-level-pilot = Piloto
+id-card-access-level-pilot = Piloto (OBSOLETO)
 
-id-card-access-level-mail = Correio
+id-card-access-level-mail = Correio (OBSOLETO)
 
-id-card-access-level-mercenary = Mercenário
+id-card-access-level-mercenary = Mercenário (OBSOLETO)
 
-id-card-access-level-stc = Controlador de Tráfego da Estação
+id-card-access-level-stc = Controlador de Tráfego da Estação (OBSOLETO)
 
-id-card-access-level-sergeant = Líder de Esquadrão TSFMC
+id-card-access-level-sergeant = Líder de Esquadrão TSFMC (OBSOLETO)
 
-id-card-access-level-bailiff = Comando TSFMC
+id-card-access-level-bailiff = Comando TSFMC (OBSOLETO)
 
-id-card-access-level-pirate = PDV
+id-card-access-level-pirate = PDV (OBSOLETO)

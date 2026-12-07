@@ -42,10 +42,12 @@ shuttle-console-nav-settings = Configurações
 shuttle-console-iff-toggle = Mostrar IFF
 shuttle-console-iff-detailed = IFF Detalhado
 shuttle-console-dock-toggle = Mostrar Docas
+shuttle-console-markers-toggle = Mostrar Marcadores
 shuttle-console-iffshuttles-toggle = Mostrar Naves
 shuttle-console-iff-toggle-short = IFF
 shuttle-console-iff-detailed-short = IFF D.
 shuttle-console-dock-toggle-short = DOCAS
+shuttle-console-markers-toggle-short = MARC
 
 # MAP
 

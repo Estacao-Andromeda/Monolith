@@ -1,7 +1,7 @@
 # ====================================================================
 # Prototype Localization File
-# Generated: 2026-10-10 13:51:24
-# Total prototypes: 71
+# Generated: 2026-12-03 14:33:08
+# Total prototypes: 72
 # ====================================================================
 
 # From: _NF/Loadouts/Jobs/Contractor/belt.yml
@@ -170,6 +170,8 @@ ent-MercenaryClothingShoesMagSecurity = security magboots (empty)
 # From: _NF/Loadouts/Jobs/Nfsd/belt.yml
 
 ent-BrigmedicClothingBeltBrigmedicWebbing = TSFMC webbing (filled)
+
+ent-NfsdBelt = TSFMC belt (filled)
 
 ent-NfsdWebbing = TSFMC webbing (filled)
 
